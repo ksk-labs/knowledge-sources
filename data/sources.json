@@ -1,0 +1,74 @@
+[
+  {
+    "id": "anthropic-building-effective-agents",
+    "title": "Building effective agents",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "publisher": "Anthropic",
+    "published": "2024-12-19",
+    "updated": "2026-10-09",
+    "category": "エージェント設計",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "最も単純な解法を優先し、複雑化は成果が実証された時だけ、という原則の中核記事。一次情報で確認済み（2026-10-27）"
+  },
+  {
+    "id": "anthropic-effective-context-engineering",
+    "title": "Effective context engineering for AI agents",
+    "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "publisher": "Anthropic",
+    "published": "2025-09-29",
+    "updated": "2026-10-18",
+    "category": "文脈管理",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "文脈は有限で腐敗する。高信号の最小集合とジャストインタイム取得が主題。一次情報で確認済み（2026-10-27）"
+  },
+  {
+    "id": "anthropic-effective-harnesses-long-running-agents",
+    "title": "Effective harnesses for long-running agents",
+    "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+    "publisher": "Anthropic",
+    "published": "2025-11-26",
+    "updated": "2026-10-18",
+    "category": "ハーネス",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "passes フィールドつき機能一覧、進捗ファイル、セッション開始時のオリエンテーションが主題。一次情報で確認済み（2026-10-27）"
+  },
+  {
+    "id": "claude-fold-subagents-into-main-agent-loop",
+    "title": "Building agents: When to fold subagents into your main agent loop",
+    "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+    "publisher": "Anthropic (Claude)",
+    "published": null,
+    "updated": null,
+    "category": "エージェント設計",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "ページに公開日の表示が無かった（2026-10-27 取得時点）。単一エージェント＋スキルが分割型より優れることが多いという記事"
+  },
+  {
+    "id": "anthropic-engineering-index",
+    "title": "Anthropic Engineering（記事一覧）",
+    "url": "https://www.anthropic.com/engineering",
+    "publisher": "Anthropic",
+    "published": null,
+    "updated": null,
+    "category": "情報源ストリーム",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "新着・改訂の月次確認対象。一覧ページはテキスト取得で描画されず、網羅性は未保証"
+  },
+  {
+    "id": "yori",
+    "title": "yori（AIとの共同開発のためのハーネス工学の知識基盤）",
+    "url": "https://github.com/Yoshi-Dai-1/yori",
+    "publisher": "Yoshi-Dai-1",
+    "published": "2026-04-19",
+    "updated": "2026-10-17",
+    "category": "ハーネス",
+    "status": "評価済み",
+    "supersedes": null,
+    "note": "リポジトリ自体が情報源。published は作成日、updated は最新リリース 1.17.0 の日付。評価は evaluations/2026-10-27-yori.md。読み取り専用の参照であり、変更対象ではない"
+  }
+]
