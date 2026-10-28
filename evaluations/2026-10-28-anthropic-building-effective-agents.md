@@ -131,4 +131,4 @@
 ## 次のアクション
 
 - [ ] 試行（判定1）: ACI チェック項目の追加と、gh_api.py／CONNECTOR.md への机上点検。成功条件は判定1に記載。記録は muse-workspace のプロジェクト記録に置く。時間枠は判定1に記載。 配線先: repo-doc:muse-workspace/docs/project-record.md 時間枠: 2026-12-31
-- [ ] 関連する未評価: claude.com「Building agents: When to fold subagents into your main agent loop」の評価（主張6の部分判定の確定。登録済みの Anthropic 系で残る未評価は、これと記事一覧ストリームである）。
+- [x] 関連する未評価: claude.com「Building agents: When to fold subagents into your main agent loop」の評価（主張6の部分判定の確定。登録済みの Anthropic 系で残る未評価は、これと記事一覧ストリームである）。→ 2026-10-28 解消：同記事の評価は `evaluations/2026-10-28-claude-fold-subagents-into-main-agent-loop.md` として実施済みであり、主張6の部分判定はそこで確定した。
