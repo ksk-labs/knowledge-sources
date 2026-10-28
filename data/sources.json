@@ -31,9 +31,9 @@
     "published": "2025-11-26",
     "updated": "2026-10-18",
     "category": "ハーネス",
-    "status": "未評価",
+    "status": "評価済み",
     "supersedes": null,
-    "note": "passes フィールドつき機能一覧、進捗ファイル、セッション開始時のオリエンテーションが主題。一次情報で確認済み（2026-10-27）"
+    "note": "passes フィールドつき機能一覧、進捗ファイル、セッション開始時のオリエンテーションが主題。一次情報で確認済み（2026-10-27） 評価は evaluations/2026-10-28-anthropic-effective-harnesses.md（採用候補は passes つき機能一覧による完了管理の1件、採用対象は特定プロジェクト＝メディアの配信確認・図書館連携）"
   },
   {
     "id": "claude-fold-subagents-into-main-agent-loop",
