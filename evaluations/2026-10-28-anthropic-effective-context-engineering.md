@@ -116,4 +116,4 @@
 ## 次のアクション
 
 - [x] 試行（判定1）: `~/AGENTS.md` の高度点検と剪定。事前に akapen の軽量版で分類方針をユーザーに確認する。成功条件は判定1に記載。記録は muse-workspace のプロジェクト記録に置く。時間枠は 2026-11-11 まで。→ 2026-10-28 実施済み（分類表に基づく剪定を実施し、監査と check_records のグリーンを確認。確定値は muse-workspace のプロジェクト記録の進捗に記録）
-- [ ] 関連する未評価: claude.com「Building agents: When to fold subagents into your main agent loop」の評価（主張5の改訂元。サブエージェント運用を変える判断は、その評価の後に置く）。
+- [x] 関連する未評価: claude.com「Building agents: When to fold subagents into your main agent loop」の評価（主張5の改訂元。サブエージェント運用を変える判断は、その評価の後に置く）。→ 2026-10-28 解消：同記事の評価は `evaluations/2026-10-28-claude-fold-subagents-into-main-agent-loop.md` として実施済みであり、サブエージェント運用の判断はそこで確定した。
