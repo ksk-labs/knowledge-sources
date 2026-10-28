@@ -21,7 +21,7 @@
     "category": "文脈管理",
     "status": "評価済み",
     "supersedes": null,
-    "note": "文脈は有限で腐敗する。高信号の最小集合とジャストインタイム取得が主題。一次情報で確認済み（2026-10-27） 評価は evaluations/2026-10-28-anthropic-effective-context-engineering.md（採用候補は常駐面の高度点検と剪定の1件、採用対象は共有環境）"
+    "note": "文脈は有限で腐敗する。高信号の最小集合とジャストインタイム取得が主題。一次情報で確認済み（2026-10-27） 評価は evaluations/2026-10-28-anthropic-effective-context-engineering.md（採用候補は常駐面の高度点検と剪定の1件、採用対象は共有環境） 採用・完了のポインタ: 判定1の試行（~/AGENTS.md の高度点検と剪定）は 2026-10-28 に実施済み（完了）。証跡は evaluations/2026-10-28-anthropic-effective-context-engineering.md の「次のアクション」の試行行と、muse-workspace のプロジェクト記録の進捗"
   },
   {
     "id": "anthropic-effective-harnesses-long-running-agents",
@@ -69,6 +69,6 @@
     "category": "ハーネス",
     "status": "評価済み",
     "supersedes": null,
-    "note": "リポジトリ自体が情報源。published は作成日、updated は最新リリース 1.17.0 の日付。評価は evaluations/2026-10-27-yori.md。読み取り専用の参照であり、変更対象ではない。位置づけは二次的・歴史的な参照：Anthropic の古い記事を土台に構築されたもので、参考とは設計の考え方の抽出を指し、実装の移植ではない（2026-10-28 前提訂正）"
+    "note": "リポジトリ自体が情報源。published は作成日、updated は最新リリース 1.17.0 の日付。評価は evaluations/2026-10-27-yori.md。読み取り専用の参照であり、変更対象ではない。位置づけは二次的・歴史的な参照：Anthropic の古い記事を土台に構築されたもので、参考とは設計の考え方の抽出を指し、実装の移植ではない（2026-10-28 前提訂正） 採用・完了のポインタ: 試行1（秘密パターンの単一正化）は 2026-10-28 に採用済み。証跡は evaluations/2026-10-27-yori.md の「2. 秘密パターンの単一正→フック生成」の試行結果と、採用先 muse-workspace のプロジェクト記録（決定履歴 2026-10-28）"
   }
 ]
