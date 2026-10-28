@@ -43,9 +43,9 @@
     "published": null,
     "updated": null,
     "category": "エージェント設計",
-    "status": "未評価",
+    "status": "評価済み",
     "supersedes": null,
-    "note": "ページに公開日の表示が無かった（2026-10-27 取得時点）。単一エージェント＋スキルが分割型より優れることが多いという記事"
+    "note": "ページに公開日の表示が無かった（2026-10-27 取得時点）。単一エージェント＋スキルが分割型より優れることが多いという記事 評価は evaluations/2026-10-28-claude-fold-subagents-into-main-agent-loop.md（採用候補は無し。先行評価で保留されていたサブエージェント運用の判断を解消し、現行運用の維持を確認。評価時の取得ではページ末尾に Published: 2026-10-22 の表示があったが、登録簿の published は null のまま据え置いた）"
   },
   {
     "id": "anthropic-engineering-index",
