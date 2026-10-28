@@ -40,12 +40,12 @@
     "title": "Building agents: When to fold subagents into your main agent loop",
     "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
     "publisher": "Anthropic (Claude)",
-    "published": null,
+    "published": "2026-10-22",
     "updated": null,
     "category": "エージェント設計",
     "status": "評価済み",
     "supersedes": null,
-    "note": "ページに公開日の表示が無かった（2026-10-27 取得時点）。単一エージェント＋スキルが分割型より優れることが多いという記事 評価は evaluations/2026-10-28-claude-fold-subagents-into-main-agent-loop.md（採用候補は無し。先行評価で保留されていたサブエージェント運用の判断を解消し、現行運用の維持を確認。評価時の取得ではページ末尾に Published: 2026-10-22 の表示があったが、登録簿の published は null のまま据え置いた）"
+    "note": "ページに公開日の表示が無かった（2026-10-27 取得時点）。単一エージェント＋スキルが分割型より優れることが多いという記事 評価は evaluations/2026-10-28-claude-fold-subagents-into-main-agent-loop.md（採用候補は無し。先行評価で保留されていたサブエージェント運用の判断を解消し、現行運用の維持を確認。評価時の取得ではページ末尾に Published: 2026-10-22 の表示があったが、登録簿の published は null のまま据え置いた）。公開日はその後 2026-10-28 の再取得でもページ末尾に Published: 2026-10-22 の表示を確認したため、published を 2026-10-22 に更新した（2026-10-27 の取得で表示が確認できなかった経緯つき）"
   },
   {
     "id": "anthropic-engineering-index",
