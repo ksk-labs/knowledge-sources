@@ -7,9 +7,9 @@
     "published": "2024-12-19",
     "updated": "2026-10-09",
     "category": "エージェント設計",
-    "status": "未評価",
+    "status": "評価済み",
     "supersedes": null,
-    "note": "最も単純な解法を優先し、複雑化は成果が実証された時だけ、という原則の中核記事。一次情報で確認済み（2026-10-27）"
+    "note": "最も単純な解法を優先し、複雑化は成果が実証された時だけ、という原則の中核記事。一次情報で確認済み（2026-10-27） 評価は evaluations/2026-10-28-anthropic-building-effective-agents.md（採用候補は ACI 点検の作成工程への組み込みの1件、採用対象は共有環境）"
   },
   {
     "id": "anthropic-effective-context-engineering",
