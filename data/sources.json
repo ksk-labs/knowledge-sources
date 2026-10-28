@@ -7,7 +7,7 @@
     "published": "2024-12-19",
     "updated": "2026-10-09",
     "category": "エージェント設計",
-    "status": "評価済み",
+    "status": "採用候補",
     "supersedes": null,
     "note": "最も単純な解法を優先し、複雑化は成果が実証された時だけ、という原則の中核記事。一次情報で確認済み（2026-10-27） 評価は evaluations/2026-10-28-anthropic-building-effective-agents.md（採用候補は ACI 点検の作成工程への組み込みの1件、採用対象は共有環境）"
   },
@@ -19,7 +19,7 @@
     "published": "2025-09-29",
     "updated": "2026-10-18",
     "category": "文脈管理",
-    "status": "評価済み",
+    "status": "採用済み",
     "supersedes": null,
     "note": "文脈は有限で腐敗する。高信号の最小集合とジャストインタイム取得が主題。一次情報で確認済み（2026-10-27） 評価は evaluations/2026-10-28-anthropic-effective-context-engineering.md（採用候補は常駐面の高度点検と剪定の1件、採用対象は共有環境） 採用・完了のポインタ: 判定1の試行（~/AGENTS.md の高度点検と剪定）は 2026-10-28 に実施済み（完了）。証跡は evaluations/2026-10-28-anthropic-effective-context-engineering.md の「次のアクション」の試行行と、muse-workspace のプロジェクト記録の進捗"
   },
@@ -31,7 +31,7 @@
     "published": "2025-11-26",
     "updated": "2026-10-18",
     "category": "ハーネス",
-    "status": "評価済み",
+    "status": "採用候補",
     "supersedes": null,
     "note": "passes フィールドつき機能一覧、進捗ファイル、セッション開始時のオリエンテーションが主題。一次情報で確認済み（2026-10-27） 評価は evaluations/2026-10-28-anthropic-effective-harnesses.md（採用候補は passes つき機能一覧による完了管理の1件、採用対象は特定プロジェクト＝メディアの配信確認・図書館連携）"
   },
@@ -67,7 +67,7 @@
     "published": "2026-04-19",
     "updated": "2026-10-17",
     "category": "ハーネス",
-    "status": "評価済み",
+    "status": "採用済み",
     "supersedes": null,
     "note": "リポジトリ自体が情報源。published は作成日、updated は最新リリース 1.17.0 の日付。評価は evaluations/2026-10-27-yori.md。読み取り専用の参照であり、変更対象ではない。位置づけは二次的・歴史的な参照：Anthropic の古い記事を土台に構築されたもので、参考とは設計の考え方の抽出を指し、実装の移植ではない（2026-10-28 前提訂正） 採用・完了のポインタ: 試行1（秘密パターンの単一正化）は 2026-10-28 に採用済み。証跡は evaluations/2026-10-27-yori.md の「2. 秘密パターンの単一正→フック生成」の試行結果と、採用先 muse-workspace のプロジェクト記録（決定履歴 2026-10-28）"
   }
