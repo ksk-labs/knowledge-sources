@@ -19,9 +19,9 @@
     "published": "2025-09-29",
     "updated": "2026-10-18",
     "category": "文脈管理",
-    "status": "未評価",
+    "status": "評価済み",
     "supersedes": null,
-    "note": "文脈は有限で腐敗する。高信号の最小集合とジャストインタイム取得が主題。一次情報で確認済み（2026-10-27）"
+    "note": "文脈は有限で腐敗する。高信号の最小集合とジャストインタイム取得が主題。一次情報で確認済み（2026-10-27） 評価は evaluations/2026-10-28-anthropic-effective-context-engineering.md（採用候補は常駐面の高度点検と剪定の1件、採用対象は共有環境）"
   },
   {
     "id": "anthropic-effective-harnesses-long-running-agents",
