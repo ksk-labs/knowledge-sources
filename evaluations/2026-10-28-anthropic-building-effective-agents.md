@@ -130,5 +130,5 @@
 
 ## 次のアクション
 
-- [ ] 試行（判定1）: ACI チェック項目の追加と、gh_api.py／CONNECTOR.md への机上点検。成功条件は判定1に記載。記録は muse-workspace のプロジェクト記録に置く。時間枠は判定1に記載。 配線先: repo-doc:muse-workspace/docs/project-record.md 配線先: local-doc:~/workspace/custom-connectors/custom.github-ksk-bot/CONNECTOR.md 時間枠: 2026-12-31
+- [x] 試行（判定1）: ACI チェック項目の追加と、gh_api.py／CONNECTOR.md への机上点検。成功条件は判定1に記載。記録は muse-workspace のプロジェクト記録に置く。時間枠は判定1に記載。 配線先: repo-doc:muse-workspace/docs/project-record.md 配線先: local-doc:~/workspace/custom-connectors/custom.github-ksk-bot/CONNECTOR.md 時間枠: 2026-12-31 → 2026-10-30 実施済み：時間枠の条項により、試行対象は新規作成した custom.huggingface コネクターとそのヘルパー hf_api.py となった。成功条件 (1)〜(4) はすべて充足した（チェック項目は muse-workspace README へ追加、机上点検の指摘7件はすべて修正で閉鎖、ゼロ文脈テストは8問全問正答、監査と check_records はグリーンを維持）。記録の正は muse-workspace のプロジェクト記録（2026-10-30 の進捗）。gh_api.py／CONNECTOR.md への遡及点検は同記録の「次のアクション」に分離して残置した
 - [x] 関連する未評価: claude.com「Building agents: When to fold subagents into your main agent loop」の評価（主張6の部分判定の確定。登録済みの Anthropic 系で残る未評価は、これと記事一覧ストリームである）。→ 2026-10-28 解消：同記事の評価は `evaluations/2026-10-28-claude-fold-subagents-into-main-agent-loop.md` として実施済みであり、主張6の部分判定はそこで確定した。
