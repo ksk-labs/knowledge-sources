@@ -78,6 +78,7 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 
 ## 進捗
 
+- 2026-10-31: opencode の評価を完了した（評価記録は evaluations/2026-10-31-opencode.md）。判定： 本体の全面導入ではなく現行の実行役としての継続利用を根拠つきで明文化し、権限設定の最小導入と版の現行化のみ採用候補（試行へ。akapen 整合が前提、時間枠 2026-11-30。登録簿は「採用候補」）。グローバル設定が無く deny ゼロの状態で実行役が動いていることが最大の発見で、試行の動機になっている。
 - 2026-10-31: ユーザーの指示（その他の調査・評価をどんどん進めること。エージェント層の評価だけでは全体の運用・設計を検討できないこと）を受け、評価対象を層ごとに拡張した。層の範囲と各層の状態の正は基盤計画（ゴール文書 ai-base-and-adoption-plan.md）の層マップ。新規登録11件（opencode、modelcontextprotocol、brainmaxxing、cline、goose、mem0、letta、langfuse、n8n、litellm、openrouter）で登録簿は32件になった。あわせて anthropic-sandbox-runtime の評価の開始点を、Pipali のサンドボックス設計取り込み試行の着手判断時から 2026-10-31 へ前倒しした（評価は情報収集であり、試行の扱いは変えない）。第1陣として anthropic-sandbox-runtime、modelcontextprotocol、opencode の評価を開始した。
 - 2026-10-31: pipali の評価を完了した（評価記録は evaluations/2026-10-31-pipali.md）。判定： 本体の全面導入は見送り、サンドボックス権限モデルの設計取り込みのみ採用候補（試行へ。akapen 整合が前提、時間枠 2027-02-28。登録簿は「採用候補」）。既定のモデル供給が Pipali Platform の従量課金で完全無料と衝突することが最重要の発見。あわせて、評価中に発見した @anthropic-ai/sandbox-runtime（Anthropic、Apache-2.0）を知識源レジストリへ新規登録した（登録簿は21件）。これで当初候補と追加候補の評価は一巡した。
 - 2026-10-31: openbot の評価を完了した（評価記録は evaluations/2026-10-31-openbot.md。当初のドラフトは切断で不完全だったため補完を行い、45,296 バイト・切断マーカー無しを実物で確認してから統合した）。判定： 採用候補は無く、本体導入等はすべて見送り、設計思想の参照のみ保留（再評価は事象依存で時間枠を持たない。登録簿は「評価済み」）。ライセンス PolyForm Noncommercial 1.0.0 が収益化と両立しないことが決め手の一つ。運営主体 Synthetify Labs を一次確認し登録簿の publisher を更新した。
@@ -120,7 +121,9 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [ ] Pipali のサンドボックス権限モデルの設計取り込み試行を開始する（評価記録 evaluations/2026-10-31-pipali.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。先行試行の判定後に着手判断をし、試行前に akapen でユーザーと整合することが前提。時間枠: 2027-02-28）
 - [ ] @anthropic-ai/sandbox-runtime の評価を行う（評価の論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。開始日: 2026-10-31（ユーザーの指示により当初の発動条件から前倒し。時間枠: 2027-02-28 は試行側の枠として維持））
 - [ ] Model Context Protocol（modelcontextprotocol）の評価を行う（評価の論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。開始日: 2026-10-31）
-- [ ] OpenCode（opencode）の評価を行う（評価の論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。開始日: 2026-10-31）
+- [x] OpenCode（opencode）の評価を行う（2026-10-31 完了。評価記録 evaluations/2026-10-31-opencode.md）
+- [ ] OpenCode の権限設定の最小導入と版の現行化の試行を開始する（評価記録 evaluations/2026-10-31-opencode.md の試行案が正本。配線先: local-doc:~/AGENTS.md。版の変更を含むため、試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-30）
+- [ ] OpenCode の契約プラン名と Extra Usage の現在設定を確認する（評価記録 evaluations/2026-10-31-opencode.md の未確認事項への対応で、資源の月次確認の場で Console の実測として行う。配線先: repo-doc:muse-workspace/docs/project-record.md。時間枠: 2026-11-30）
 - [ ] 層マップの残りの評価を行う： brainmaxxing（開始日: 2026-11-03）、cline と goose（開始日: 2026-11-05）、mem0 と letta（開始日: 2026-11-08）、langfuse と n8n（開始日: 2026-11-12）、litellm と openrouter（開始日: 2026-11-16）。各評価の論点は登録簿の note が正本で、層の範囲と状態は基盤計画の層マップが正（配線先: repo-doc:knowledge-sources/docs/project-record.md）
 - [ ] OpenClaw のゲートウェイ到達経路の再判定を行う（評価記録 evaluations/2026-10-31-openclaw.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。Hermes 試行の判定（2026-11-22）を受けた後に行い、試行へ進める場合は試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-29）
 - [ ] Hermes Agent のゲートウェイ限定試行を開始する（評価記録 evaluations/2026-10-31-hermes-agent.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-22）
