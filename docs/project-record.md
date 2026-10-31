@@ -78,6 +78,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 
 ## 進捗
 
+- 2026-10-31: 前倒しした評価として brainmaxxing（id `brainmaxxing`）を評価し、評価記録 `evaluations/2026-10-31-brainmaxxing.md` を作成、登録簿の status を「採用候補」へ進めた。本体導入は見送り（Claude Code の機構に全面依存し私たちの基盤と衝突するうえ、`brain/` が第二のメモリ正本となり正本の一元化に反する）。採用候補は設計取り込みの2件で、いずれも置き場を増やさず既存の記録行為へ判定基準を足す形: (i) 書き込み時の振り分け＋耐久性テストの取り込み（時間枠 2027-01-31）、(ii) meditate 型メモリ監査の取り込み（5分類の棚卸しと蒸留の3条件、時間枠 2027-02-28）。保留は索引の機械的再生成と ruminate 型の過去会話発掘で、いずれも不整合・取りこぼしの実測が発動条件。一次資料で確認した彼女の原則「繰り返す修正は指示文でなく機構に符号化する」は、私たちの仕組み化の層と独立に同方向の設計だった。彼女が現在もこれを使っているかは未確認として分離した。検証ではスター数・ライセンス・作成日・最終 push 日を GitHub メタデータでスポットチェックし一致した（本人のリポジトリは読み取りのみで変更していない）。
+
 - 2026-10-31: 前倒しした評価として Cline（id `cline`）を評価し、評価記録 `evaluations/2026-10-31-cline.md` を作成、登録簿の status を「評価済み」へ進めた。判定: 本体の実行役採用は見送り。理由は能力不足ではなく OpenCode との役割の完全重複で、加えて、権限の決定的な層が OSS には無い（コマンドの安全判定はモデルが付けるフラグ依存で公式が保証外と明記し、CLI の自動承認の既定は on、シェルの許可／拒否リスト自体が存在しない）、テレメトリが既定オン（自分のキーだけでも送信される）、OpenCode Go の専用プロバイダが無く互換経由の到達も未確認、という実測が重なった。ヘッドレス代替候補としての保持は保留（発動条件は OpenCode の TUI 駆動のボトルネック化・破綻、または機械可読な受け渡しの具体的必要。再評価時に測る5項目を評価記録に定義済み）。Cline プロバイダ／ClinePass は見送り。承認設計の思想参照は保留（OpenCode 権限表の設計時点が発動条件）。一次事実として、CLI はヘッドレスが第一級用途に変わっており「VS Code 前提」の旧像は現行では崩れていることを確認した。検証ではライセンス・スター数・作成日を GitHub メタデータでスポットチェックし一致した。
 
 - 2026-10-31: ユーザーの指示（調査・評価・検証を先延ばしにしないこと。開始点は着手してよい日ではなく遅くとも着手する日として扱い、前倒しして次々と進めること。目的は私たちの環境を整えること）を受け、層マップの残りの評価9件（brainmaxxing、cline、goose、mem0、letta、langfuse、n8n、litellm、openrouter）の開始をすべて 2026-10-31 へ前倒しした。あわせて、ユーザーの問いを受けて Cursor（Anysphere）を登録簿へ新規登録し（33件）、実行役の層の比較対象として評価を開始する。Cursor は彼女の主力ハーネスだが、私たちの基盤候補としての評価は未実施だったもの。
@@ -135,6 +137,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [x] OpenCode（opencode）の評価を行う（2026-10-31 完了。評価記録 evaluations/2026-10-31-opencode.md）
 - [ ] OpenCode の権限設定の最小導入と版の現行化の試行を開始する（評価記録 evaluations/2026-10-31-opencode.md の試行案が正本。配線先: local-doc:~/AGENTS.md。版の変更を含むため、試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-30）
 - [ ] OpenCode の契約プラン名と Extra Usage の現在設定を確認する（評価記録 evaluations/2026-10-31-opencode.md の未確認事項への対応で、資源の月次確認の場で Console の実測として行う。配線先: repo-doc:muse-workspace/docs/project-record.md。時間枠: 2026-11-30）
+- [ ] brainmaxxing 試行 #2（書き込み時の振り分け＋耐久性テストの取り込み）を行う: 最小範囲と成功条件は evaluations/2026-10-31-brainmaxxing.md の試行案が正。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 2027-01-31
+- [ ] brainmaxxing 試行 #3（meditate 型のメモリ監査の取り込み）を行う: 最小範囲と成功条件は evaluations/2026-10-31-brainmaxxing.md の試行案が正。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 2027-02-28
 - [ ] 層マップの残りの評価を行う： 2026-10-31 のユーザー指示（先延ばし禁止）により全件の開始を 2026-10-31 へ前倒しし、順次実施中（当初は brainmaxxing 2026-11-03、cline と goose 2026-11-05、mem0 と letta 2026-11-08、langfuse と n8n 2026-11-12、litellm と openrouter 2026-11-16 の開始日だった）。各評価の論点は登録簿の note が正本で、層の範囲と状態は基盤計画の層マップが正（配線先: repo-doc:knowledge-sources/docs/project-record.md）。
 - [ ] Cursor を実行役の層の比較対象として評価する（開始: 2026-10-31。ユーザーの問いを受けて新規登録。論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md）
 - [ ] OpenClaw のゲートウェイ到達経路の再判定を行う（評価記録 evaluations/2026-10-31-openclaw.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。Hermes 試行の判定（2026-11-22）を受けた後に行い、試行へ進める場合は試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-29）
