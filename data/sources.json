@@ -79,9 +79,9 @@
     "published": null,
     "updated": null,
     "category": "パーソナルAIエージェント",
-    "status": "未評価",
+    "status": "評価済み",
     "supersedes": null,
-    "note": "自分のデバイスで動くパーソナルAIエージェント（公式の見出しは Personal AI Assistant）。有料プランは無くコードは無償（MIT とされるが、ライセンスは GitHub README を引く二次情報のため、評価時に一次確認する）。モデル費用は自己負担。登録の経緯：2026-10-31 のパーソナルAIエージェント・カテゴリ調査で、完全無料の範囲で評価パイプラインに載せる候補3件の1つに絞り込んだ（調査記録は ~/workspace/research_notes/personal-ai-agent-category-survey-20261031-0416/report.md、方針は lauren-tan-research 側の基盤計画）。ローカル実行型のため、評価では「どこで動かすか」（ユーザーのマシンか Muse の VM か）を明示する。ローレン・タン氏が自身の投稿で競合として名指しした一次資料もある（lauren-tan-research の X 台帳）。日付は公式ページで確認できなかったため null（推測で埋めない）。"
+    "note": "自分のデバイスで動くパーソナルAIエージェント（公式の見出しは Personal AI Assistant）。有料プランは無くコードは無償（MIT とされるが、ライセンスは GitHub README を引く二次情報のため、評価時に一次確認する）。モデル費用は自己負担。登録の経緯：2026-10-31 のパーソナルAIエージェント・カテゴリ調査で、完全無料の範囲で評価パイプラインに載せる候補3件の1つに絞り込んだ（調査記録は ~/workspace/research_notes/personal-ai-agent-category-survey-20261031-0416/report.md、方針は lauren-tan-research 側の基盤計画）。ローカル実行型のため、評価では「どこで動かすか」（ユーザーのマシンか Muse の VM か）を明示する。ローレン・タン氏が自身の投稿で競合として名指しした一次資料もある（lauren-tan-research の X 台帳）。日付は公式ページで確認できなかったため null（推測で埋めない）。 評価記録 evaluations/2026-10-31-openclaw.md（2026-10-31）。判定： 本体の全面導入は見送り、ゲートウェイ到達経路は保留（Hermes 試行失敗時の代替候補。再判定の時間枠は 2026-11-29）。ライセンス MIT と BYOK（OpenCode Go の公式プロバイダを含む。キーはローカル ~/.openclaw 配下に保管）を一次確認した。登録時の前提「自分のデバイスで実行が公式の前提」は改訂された（Gateway は VPS／VM 常駐も公式の範囲内で、デバイス依存はノード機能のみ）。LINE チャネルを持つことが Hermes との実質的な差。"
   },
   {
     "id": "copilotkit-opendots",
@@ -91,9 +91,9 @@
     "published": null,
     "updated": null,
     "category": "パーソナルAIエージェント",
-    "status": "未評価",
+    "status": "評価済み",
     "supersedes": null,
-    "note": "always-on AI coworkers を掲げるオープンソースのテンプレート（Alpha）。ホスト型の製品ではなく自前ホスト用で、リポジトリは https://github.com/CopilotKit/OpenDots 。ライセンスは公式が completely open source と明記し、MIT は二次情報（評価時に一次確認する）。同名プロジェクトが複数あるため、この id は CopilotKit のものを指す。登録の経緯は openclaw の note と同じ調査（2026-10-31）。自前ホスト先の選定と、会話基盤（CopilotKit Intelligence）側にデータが残る構成かどうかが評価の論点。日付は公式ページで確認できなかったため null。"
+    "note": "always-on AI coworkers を掲げるオープンソースのテンプレート（Alpha）。ホスト型の製品ではなく自前ホスト用で、リポジトリは https://github.com/CopilotKit/OpenDots 。ライセンスは公式が completely open source と明記し、MIT は二次情報（評価時に一次確認する）。同名プロジェクトが複数あるため、この id は CopilotKit のものを指す。登録の経緯は openclaw の note と同じ調査（2026-10-31）。自前ホスト先の選定と、会話基盤（CopilotKit Intelligence）側にデータが残る構成かどうかが評価の論点。日付は公式ページで確認できなかったため null。 評価記録 evaluations/2026-10-31-copilotkit-opendots.md（2026-10-31）。判定： 本体（テンプレートを採用して自前ホストの常駐基盤を構築・運用）は見送り、設計思想（権限分離・承認カード・冪等回復・中断の明示）と AG-UI プロトコルは保留（再評価は事象依存で時間枠は持たない）。ライセンス MIT と BYOK（自前サーバの .env に置き、キーはサーバ側）を一次確認した。会話基盤 CopilotKit Intelligence が必須で、会話はその配置先に永続化される（私たちの環境では自分の側に置く構成が取れず、ホスト型では提供元クラウドに残る）。Intelligence の無料ホスト枠は組織あたり月1,000インタラクション、Pay as you go は $49/月。"
   },
   {
     "id": "openbot",
