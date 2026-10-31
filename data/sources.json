@@ -70,5 +70,41 @@
     "status": "採用済み",
     "supersedes": null,
     "note": "リポジトリ自体が情報源。published は作成日、updated は最新リリース 1.17.0 の日付。評価は evaluations/2026-10-27-yori.md。読み取り専用の参照であり、変更対象ではない。位置づけは二次的・歴史的な参照：Anthropic の古い記事を土台に構築されたもので、参考とは設計の考え方の抽出を指し、実装の移植ではない（2026-10-28 前提訂正） 採用・完了のポインタ: 試行1（秘密パターンの単一正化）は 2026-10-28 に採用済み。証跡は evaluations/2026-10-27-yori.md の「2. 秘密パターンの単一正→フック生成」の試行結果と、採用先 muse-workspace のプロジェクト記録（決定履歴 2026-10-28）"
+  },
+  {
+    "id": "openclaw",
+    "title": "OpenClaw",
+    "url": "https://openclaw.ai/",
+    "publisher": "OpenClaw Foundation",
+    "published": null,
+    "updated": null,
+    "category": "パーソナルAIエージェント",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "自分のデバイスで動くパーソナルAIエージェント（公式の見出しは Personal AI Assistant）。有料プランは無くコードは無償（MIT とされるが、ライセンスは GitHub README を引く二次情報のため、評価時に一次確認する）。モデル費用は自己負担。登録の経緯：2026-10-31 のパーソナルAIエージェント・カテゴリ調査で、完全無料の範囲で評価パイプラインに載せる候補3件の1つに絞り込んだ（調査記録は ~/workspace/research_notes/personal-ai-agent-category-survey-20261031-0416/report.md、方針は lauren-tan-research 側の基盤計画）。ローカル実行型のため、評価では「どこで動かすか」（ユーザーのマシンか Muse の VM か）を明示する。ローレン・タン氏が自身の投稿で競合として名指しした一次資料もある（lauren-tan-research の X 台帳）。日付は公式ページで確認できなかったため null（推測で埋めない）。"
+  },
+  {
+    "id": "copilotkit-opendots",
+    "title": "OpenDots（CopilotKit）",
+    "url": "https://www.copilotkit.ai/opendots",
+    "publisher": "CopilotKit",
+    "published": null,
+    "updated": null,
+    "category": "パーソナルAIエージェント",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "always-on AI coworkers を掲げるオープンソースのテンプレート（Alpha）。ホスト型の製品ではなく自前ホスト用で、リポジトリは https://github.com/CopilotKit/OpenDots 。ライセンスは公式が completely open source と明記し、MIT は二次情報（評価時に一次確認する）。同名プロジェクトが複数あるため、この id は CopilotKit のものを指す。登録の経緯は openclaw の note と同じ調査（2026-10-31）。自前ホスト先の選定と、会話基盤（CopilotKit Intelligence）側にデータが残る構成かどうかが評価の論点。日付は公式ページで確認できなかったため null。"
+  },
+  {
+    "id": "openbot",
+    "title": "OpenBot（openbot.run）",
+    "url": "https://openbot.run/",
+    "publisher": "未確認",
+    "published": null,
+    "updated": null,
+    "category": "パーソナルAIエージェント",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "自分のコンピュータで動く持続型エージェント製品（公式：Persistent AI teammates on your own computer、価格は $0）。ソースは公開されているが、ライセンスは PolyForm Noncommercial 1.0.0（非商用のみ無償）で OSI オープンソースではない。収益化と両立しない可能性があるため、評価ではライセンスと収益化の適合を最初に確認する。運営主体の会社名は公式ページで確認できなかった（未確認）。OpenDots の公式ページ内にも同名の別コンポーネント（コンテナ管理）があり、混同しないこと。登録の経緯は openclaw の note と同じ調査（2026-10-31）。日付は公式ページで確認できなかったため null。"
   }
 ]
