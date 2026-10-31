@@ -271,9 +271,9 @@
     "published": null,
     "updated": null,
     "category": "連携規格／プロトコル",
-    "status": "未評価",
+    "status": "採用候補",
     "supersedes": null,
-    "note": "エージェントとツール・データを接続する公開規格。彼女の側でも tinkabot が API を見て MCP を生成し、React Compiler 用の試作 MCP の記録がある（lauren-tan-research のツール総覧）。私たちのコネクタ基盤の設計に直結するため、連携規格の層の第一対象として登録した。仕様リポジトリ modelcontextprotocol/modelcontextprotocol を GitHub メタデータで確認： 作成 2024-09-24、スター約9.6k（2026-10-31 実測）。現在の運営体制（Anthropic からコミュニティ側への移行の有無を含む）は評価で一次確認する。評価の開始日は 2026-10-31。日付は公式ページで確認できなかったため null。"
+    "note": "エージェントとツール・データを接続する公開規格。彼女の側でも tinkabot が API を見て MCP を生成し、React Compiler 用の試作 MCP の記録がある（lauren-tan-research のツール総覧）。私たちのコネクタ基盤の設計に直結するため、連携規格の層の第一対象として登録した。仕様リポジトリ modelcontextprotocol/modelcontextprotocol を GitHub メタデータで確認： 作成 2024-09-24、スター約9.6k（2026-10-31 実測）。現在の運営体制（Anthropic からコミュニティ側への移行の有無を含む）は評価で一次確認する。評価の開始日は 2026-10-31。日付は公式ページで確認できなかったため null。 2026-10-31評価: 3軸で判定。コネクタ設計の規格としての MCP 規律の取り込み（試行へ、時間枠 2027-03-31）と、自前道具のローカル読み取り専用 stdio サーバー化（試行へ、時間枠 2027-04-30）が採用候補。公開 MCP サーバーの利用は保留（第三者サーバーは現時点で見送り）。認可フローの移植とリモート公開／Registry 登録は見送り。詳細は evaluations/2026-10-31-modelcontextprotocol.md。"
   },
   {
     "id": "brainmaxxing",

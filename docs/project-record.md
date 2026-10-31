@@ -78,6 +78,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 
 ## 進捗
 
+- 2026-10-31: 第1陣の評価その2として Model Context Protocol（MCP、id `modelcontextprotocol`）を評価し、評価記録 `evaluations/2026-10-31-modelcontextprotocol.md` を作成、登録簿の status を「採用候補」へ進めた。判定は3軸。(a) コネクタ設計の規格としての取り込みは採用候補（試行へ）。取り込むのは実装ではなく設計規律（操作の型付け、読み書き区別の明示、ツール説明を信頼しない前提、同意と境界の書き方、トークン素通し禁止等の資格情報の原則、状態の明示ハンドル、版の固定）で、試行は既存の ACI 机上点検と同じ発動点に束ねる。認可フロー（OAuth リソースサーバー型）自体の移植は Secure Vault＋仲介モデルと競合するため見送り。(b) 公開 MCP サーバーの利用は保留（第三者サーバーは登録が自己申告・審査なしで、stdio 実行は任意コード実行に等しいため現時点で見送り）。(c) 自前の道具の MCP サーバー化は、ローカル・読み取り専用 stdio に限って採用候補（試行へ）。リモート公開と Registry 登録は見送り。一次事実として、現行仕様は 2026-07-28 版（セッションとハンドシェイクを廃止しステートレス化）、運営は 2025-12-09 に Anthropic が Linux Foundation 配下の Agentic AI Foundation（Anthropic・Block・OpenAI 共同設立）へ寄贈済み、ライセンスの現行方針はコードと仕様が Apache-2.0（「MCP は MIT」とだけ書くのは不正確）を確認した。検証では AAIF 寄贈を Linux Foundation のプレスリリースと MCP 公式ブログでスポットチェックし一致した。評価ファイルの次のアクションのチェックボックス記法は監査の走査対象の形へ正規化した。
+
 - 2026-10-31: opencode の評価を完了した（評価記録は evaluations/2026-10-31-opencode.md）。判定： 本体の全面導入ではなく現行の実行役としての継続利用を根拠つきで明文化し、権限設定の最小導入と版の現行化のみ採用候補（試行へ。akapen 整合が前提、時間枠 2026-11-30。登録簿は「採用候補」）。グローバル設定が無く deny ゼロの状態で実行役が動いていることが最大の発見で、試行の動機になっている。
 - 2026-10-31: ユーザーの指示（その他の調査・評価をどんどん進めること。エージェント層の評価だけでは全体の運用・設計を検討できないこと）を受け、評価対象を層ごとに拡張した。層の範囲と各層の状態の正は基盤計画（ゴール文書 ai-base-and-adoption-plan.md）の層マップ。新規登録11件（opencode、modelcontextprotocol、brainmaxxing、cline、goose、mem0、letta、langfuse、n8n、litellm、openrouter）で登録簿は32件になった。あわせて anthropic-sandbox-runtime の評価の開始点を、Pipali のサンドボックス設計取り込み試行の着手判断時から 2026-10-31 へ前倒しした（評価は情報収集であり、試行の扱いは変えない）。第1陣として anthropic-sandbox-runtime、modelcontextprotocol、opencode の評価を開始した。
 - 2026-10-31: pipali の評価を完了した（評価記録は evaluations/2026-10-31-pipali.md）。判定： 本体の全面導入は見送り、サンドボックス権限モデルの設計取り込みのみ採用候補（試行へ。akapen 整合が前提、時間枠 2027-02-28。登録簿は「採用候補」）。既定のモデル供給が Pipali Platform の従量課金で完全無料と衝突することが最重要の発見。あわせて、評価中に発見した @anthropic-ai/sandbox-runtime（Anthropic、Apache-2.0）を知識源レジストリへ新規登録した（登録簿は21件）。これで当初候補と追加候補の評価は一巡した。
@@ -120,7 +122,10 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [ ] Khoj の知識検索・回答部品としての限定導入の試行を開始する（評価記録 evaluations/2026-10-31-khoj.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。先行試行の判定後に着手判断をし、試行前に akapen でユーザーと整合することが前提。時間枠: 2027-01-31）
 - [ ] Pipali のサンドボックス権限モデルの設計取り込み試行を開始する（評価記録 evaluations/2026-10-31-pipali.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。先行試行の判定後に着手判断をし、試行前に akapen でユーザーと整合することが前提。時間枠: 2027-02-28）
 - [ ] @anthropic-ai/sandbox-runtime の評価を行う（評価の論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。開始日: 2026-10-31（ユーザーの指示により当初の発動条件から前倒し。時間枠: 2027-02-28 は試行側の枠として維持））
-- [ ] Model Context Protocol（modelcontextprotocol）の評価を行う（評価の論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。開始日: 2026-10-31）
+- [x] Model Context Protocol（MCP）を連携規格として評価する（開始日: 2026-10-31。評価記録 evaluations/2026-10-31-modelcontextprotocol.md。判定は3軸で、設計規律の取り込みとローカル読み取り専用 stdio サーバー化が採用候補（試行へ）、公開サーバーの利用は保留）
+- [ ] MCP 試行その1（コネクタ設計への MCP 規律の取り込み）: 発動条件は「次の新規コネクタ／ヘルパーの作成時」で、その作成自体を試行対象とし、既存の ACI 机上点検に MCP 由来の点検項目を束ねて適用する。成功条件・範囲は評価記録の試行 #1 が正。時間枠: 2027-03-31（配線先: repo-doc:knowledge-sources/docs/project-record.md）
+- [ ] MCP 試行その2（読み取り専用 MCP サーバーの試作）: 正本データ1件（media-taste の JSON を想定）への読み取り専用 stdio サーバー1本と手持ちの MCP クライアントからの接続確認まで。成功条件・範囲は評価記録の試行 #5 が正。公開（リモート／Registry 登録）は範囲に含めない。時間枠: 2027-04-30（配線先: repo-doc:knowledge-sources/docs/project-record.md）
+- [ ] MCP の再評価は、再評価条件（公式 MCP サーバーのみのサービス出現、次の仕様改訂または 2026-07-28 移行の一巡、Registry の GA、自前の道具の消費者の具体化）のいずれかが満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 - [x] OpenCode（opencode）の評価を行う（2026-10-31 完了。評価記録 evaluations/2026-10-31-opencode.md）
 - [ ] OpenCode の権限設定の最小導入と版の現行化の試行を開始する（評価記録 evaluations/2026-10-31-opencode.md の試行案が正本。配線先: local-doc:~/AGENTS.md。版の変更を含むため、試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-30）
 - [ ] OpenCode の契約プラン名と Extra Usage の現在設定を確認する（評価記録 evaluations/2026-10-31-opencode.md の未確認事項への対応で、資源の月次確認の場で Console の実測として行う。配線先: repo-doc:muse-workspace/docs/project-record.md。時間枠: 2026-11-30）
