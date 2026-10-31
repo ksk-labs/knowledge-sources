@@ -99,13 +99,13 @@
     "id": "openbot",
     "title": "OpenBot（openbot.run）",
     "url": "https://openbot.run/",
-    "publisher": "未確認",
+    "publisher": "Synthetify Labs spółka z ograniczoną odpowiedzialnością",
     "published": null,
     "updated": null,
     "category": "パーソナルAIエージェント",
-    "status": "未評価",
+    "status": "評価済み",
     "supersedes": null,
-    "note": "自分のコンピュータで動く持続型エージェント製品（公式：Persistent AI teammates on your own computer、価格は $0）。ソースは公開されているが、ライセンスは PolyForm Noncommercial 1.0.0（非商用のみ無償）で OSI オープンソースではない。収益化と両立しない可能性があるため、評価ではライセンスと収益化の適合を最初に確認する。運営主体の会社名は公式ページで確認できなかった（未確認）。OpenDots の公式ページ内にも同名の別コンポーネント（コンテナ管理）があり、混同しないこと。登録の経緯は openclaw の note と同じ調査（2026-10-31）。日付は公式ページで確認できなかったため null。"
+    "note": "自分のコンピュータで動く持続型エージェント製品（公式：Persistent AI teammates on your own computer、価格は $0）。ソースは公開されているが、ライセンスは PolyForm Noncommercial 1.0.0（非商用のみ無償）で OSI オープンソースではない。収益化と両立しない可能性があるため、評価ではライセンスと収益化の適合を最初に確認する。運営主体の会社名は公式ページで確認できなかった（未確認）。OpenDots の公式ページ内にも同名の別コンポーネント（コンテナ管理）があり、混同しないこと。登録の経緯は openclaw の note と同じ調査（2026-10-31）。日付は公式ページで確認できなかったため null。 評価記録 evaluations/2026-10-31-openbot.md（2026-10-31）。判定： 採用候補は無く、本体導入・旧 Apache-2.0 版の流用・商用ライセンス購入・ゲートウェイ限定導入・モデル供給先としての利用はいずれも見送り、資格情報をコピーせず CLI のログインを借りる設計思想の参照のみ保留（再評価は事象依存で時間枠を持たない）。決め手は3点： (1) PolyForm Noncommercial 1.0.0 は収益化を視野に入れる利用を許諾範囲の外に置く（商用ライセンスは Starter 月額 €10 からで有料化と衝突）。(2) 既存 CLI を束ねる調整の器で Muse＋OpenCode と全面重複。(3) danger-full-access＋approvalPolicy: never が製品判断として明示され権限の境界が無い。運営主体は Synthetify Labs（ポーランド法人）と一次確認し publisher を更新した。BYOK は CLI のログインを借りる主経路と OpenCode Go の直接キーの公式経路を確認。テレメトリは本番ビルドで既定有効。ライセンス解釈は条文と公式文言に基づく運用判断であり法的助言ではない。"
   },
   {
     "id": "hermes-agent",
