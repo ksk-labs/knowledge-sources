@@ -127,9 +127,9 @@
     "published": null,
     "updated": null,
     "category": "パーソナルAIエージェント",
-    "status": "未評価",
+    "status": "採用候補",
     "supersedes": null,
-    "note": "超軽量・オープンソース・セルフホストのパーソナルAIエージェント基盤（Python）。MIT。モデルアカウントは提供されず BYOK が前提（Settings→Models に自分の認証情報を保存、保管は自インスタンス内、保存ファイル名は未確認）。WebUI・CLI・チャット連携、SDK と OpenAI 互換 API を持つ。（2026-10-31 の補完調査で一次情報を確認。評価項目：インターフェース、実行場所、BYOK、役割境界、管理のしやすさ）"
+    "note": "超軽量・オープンソース・セルフホストのパーソナルAIエージェント基盤（Python）。MIT。モデルアカウントは提供されず BYOK が前提（Settings→Models に自分の認証情報を保存、保管は自インスタンス内、保存ファイル名は未確認）。WebUI・CLI・チャット連携、SDK と OpenAI 互換 API を持つ。（2026-10-31 の補完調査で一次情報を確認。評価項目：インターフェース、実行場所、BYOK、役割境界、管理のしやすさ） 評価記録 evaluations/2026-10-31-nanobot.md（2026-10-31）。判定： 本体の全面導入は見送り、OpenAI 互換 API／SDK 経由の実行部品としての組み込みは採用候補（試行へ。Hermes 試行の判定後に着手判断、akapen 整合が前提、時間枠 2026-12-15）、ゲートウェイ限定導入と Dream の思想は保留、Automations への定期実行の移管とローカルモデル運用は見送り。認証情報の保存先（~/.nanobot/config.json、環境変数プレースホルダ方式あり）と OpenCode Go 組み込みプロバイダを一次確認した。"
   },
   {
     "id": "nanoclaw",
@@ -187,9 +187,9 @@
     "published": null,
     "updated": null,
     "category": "パーソナルAIエージェント",
-    "status": "未評価",
+    "status": "採用候補",
     "supersedes": null,
-    "note": "ローカルにもクラウドにも配置できるパーソナル AI アシスタント。Apache-2.0。BYOK の手順が最も明示的（DashScope/OpenAI/Anthropic/Gemini/DeepSeek/Kimi/OpenRouter 等。Console・init・環境変数で設定、Docker 時は qwenpaw-secrets ボリュームに保管）。内蔵ローカルランタイムはキー不要で、完全無料運用を公式が想定している。REST API を持つ。（2026-10-31 の補完調査で一次情報を確認。評価項目：インターフェース、実行場所、BYOK、役割境界、管理のしやすさ）"
+    "note": "ローカルにもクラウドにも配置できるパーソナル AI アシスタント。Apache-2.0。BYOK の手順が最も明示的（DashScope/OpenAI/Anthropic/Gemini/DeepSeek/Kimi/OpenRouter 等。Console・init・環境変数で設定、Docker 時は qwenpaw-secrets ボリュームに保管）。内蔵ローカルランタイムはキー不要で、完全無料運用を公式が想定している。REST API を持つ。（2026-10-31 の補完調査で一次情報を確認。評価項目：インターフェース、実行場所、BYOK、役割境界、管理のしやすさ） 評価記録 evaluations/2026-10-31-qwenpaw.md（2026-10-31）。判定： 本体の全面導入は見送り、キー不要のローカル実行の下請けは採用候補（試行へ。Hermes 試行の判定後に着手判断、akapen 整合が前提、時間枠 2026-12-13）、ReMe の形式とガード層の思想は保留、ホスト型配置と中国系チャネル中心の連携は見送り。init 時のテレメトリ収集（--defaults で自動同意）を一次確認した。"
   },
   {
     "id": "picoclaw",
