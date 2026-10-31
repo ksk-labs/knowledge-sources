@@ -78,6 +78,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 
 ## 進捗
 
+- 2026-10-31: ユーザーの指示（調査・評価・検証を先延ばしにしないこと。開始点は着手してよい日ではなく遅くとも着手する日として扱い、前倒しして次々と進めること。目的は私たちの環境を整えること）を受け、層マップの残りの評価9件（brainmaxxing、cline、goose、mem0、letta、langfuse、n8n、litellm、openrouter）の開始をすべて 2026-10-31 へ前倒しした。あわせて、ユーザーの問いを受けて Cursor（Anysphere）を登録簿へ新規登録し（33件）、実行役の層の比較対象として評価を開始する。Cursor は彼女の主力ハーネスだが、私たちの基盤候補としての評価は未実施だったもの。
+
 - 2026-10-31: 第1陣の評価その3として @anthropic-ai/sandbox-runtime（srt、id `anthropic-sandbox-runtime`）を評価し、評価記録 `evaluations/2026-10-31-anthropic-sandbox-runtime.md` を作成、登録簿の status を「採用候補」へ進めた。判定: srt 本体を封じ込め手段として限定導入し、Pipali の試行（サンドボックス権限モデルの設計取り込み）の実施手段とする案が採用候補（試行へ）。試行は Pipali 側と一本化し、成功条件は本評価の試行案（7項目）が正、akapen 整合が前提、時間枠は Pipali と同じ 2027-02-28。保留は3件（資格情報 mask の適用は Secure Vault との接続が未設計、OpenCode TUI 全体のラップは Linux での pty の扱いが未明、ライブラリ／単体プロキシの組み込みは組み込み先が現存しない）。見送りは3件（承認ゲートの代替化、macOS／Windows 利用、設定なし既定での利用）。一次事実として、Apache-2.0、現行版 0.0.81、位置づけは Beta Research Preview で、Linux では bubblewrap＋seccomp で封じ込める。決定的な注意点は、設定なしの既定では読み取りが無制限になることで、機密保護は私たちの設定ファイルが実体を決める。私たちの VM では bubblewrap が未導入で、導入と userns 制限への対処が試行の前提条件（後者は VM の姿勢変更として akapen の対象）。検証ではライセンス・スター数・最新リリースを GitHub メタデータでスポットチェックし一致した。
 
 - 2026-10-31: 第1陣の評価その2として Model Context Protocol（MCP、id `modelcontextprotocol`）を評価し、評価記録 `evaluations/2026-10-31-modelcontextprotocol.md` を作成、登録簿の status を「採用候補」へ進めた。判定は3軸。(a) コネクタ設計の規格としての取り込みは採用候補（試行へ）。取り込むのは実装ではなく設計規律（操作の型付け、読み書き区別の明示、ツール説明を信頼しない前提、同意と境界の書き方、トークン素通し禁止等の資格情報の原則、状態の明示ハンドル、版の固定）で、試行は既存の ACI 机上点検と同じ発動点に束ねる。認可フロー（OAuth リソースサーバー型）自体の移植は Secure Vault＋仲介モデルと競合するため見送り。(b) 公開 MCP サーバーの利用は保留（第三者サーバーは登録が自己申告・審査なしで、stdio 実行は任意コード実行に等しいため現時点で見送り）。(c) 自前の道具の MCP サーバー化は、ローカル・読み取り専用 stdio に限って採用候補（試行へ）。リモート公開と Registry 登録は見送り。一次事実として、現行仕様は 2026-07-28 版（セッションとハンドシェイクを廃止しステートレス化）、運営は 2025-12-09 に Anthropic が Linux Foundation 配下の Agentic AI Foundation（Anthropic・Block・OpenAI 共同設立）へ寄贈済み、ライセンスの現行方針はコードと仕様が Apache-2.0（「MCP は MIT」とだけ書くのは不正確）を確認した。検証では AAIF 寄贈を Linux Foundation のプレスリリースと MCP 公式ブログでスポットチェックし一致した。評価ファイルの次のアクションのチェックボックス記法は監査の走査対象の形へ正規化した。
@@ -131,7 +133,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [x] OpenCode（opencode）の評価を行う（2026-10-31 完了。評価記録 evaluations/2026-10-31-opencode.md）
 - [ ] OpenCode の権限設定の最小導入と版の現行化の試行を開始する（評価記録 evaluations/2026-10-31-opencode.md の試行案が正本。配線先: local-doc:~/AGENTS.md。版の変更を含むため、試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-30）
 - [ ] OpenCode の契約プラン名と Extra Usage の現在設定を確認する（評価記録 evaluations/2026-10-31-opencode.md の未確認事項への対応で、資源の月次確認の場で Console の実測として行う。配線先: repo-doc:muse-workspace/docs/project-record.md。時間枠: 2026-11-30）
-- [ ] 層マップの残りの評価を行う： brainmaxxing（開始日: 2026-11-03）、cline と goose（開始日: 2026-11-05）、mem0 と letta（開始日: 2026-11-08）、langfuse と n8n（開始日: 2026-11-12）、litellm と openrouter（開始日: 2026-11-16）。各評価の論点は登録簿の note が正本で、層の範囲と状態は基盤計画の層マップが正（配線先: repo-doc:knowledge-sources/docs/project-record.md）
+- [ ] 層マップの残りの評価を行う： 2026-10-31 のユーザー指示（先延ばし禁止）により全件の開始を 2026-10-31 へ前倒しし、順次実施中（当初は brainmaxxing 2026-11-03、cline と goose 2026-11-05、mem0 と letta 2026-11-08、langfuse と n8n 2026-11-12、litellm と openrouter 2026-11-16 の開始日だった）。各評価の論点は登録簿の note が正本で、層の範囲と状態は基盤計画の層マップが正（配線先: repo-doc:knowledge-sources/docs/project-record.md）。
+- [ ] Cursor を実行役の層の比較対象として評価する（開始: 2026-10-31。ユーザーの問いを受けて新規登録。論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md）
 - [ ] OpenClaw のゲートウェイ到達経路の再判定を行う（評価記録 evaluations/2026-10-31-openclaw.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。Hermes 試行の判定（2026-11-22）を受けた後に行い、試行へ進める場合は試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-29）
 - [ ] Hermes Agent のゲートウェイ限定試行を開始する（評価記録 evaluations/2026-10-31-hermes-agent.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-22）
 - [ ] 保留中の試行は発動条件が満たされたら開始する（各試行の発動条件と配線先宣言は評価記録が正であり、ここには複写しない）
