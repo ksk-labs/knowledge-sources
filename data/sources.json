@@ -115,9 +115,9 @@
     "published": null,
     "updated": null,
     "category": "パーソナルAIエージェント",
-    "status": "未評価",
+    "status": "採用候補",
     "supersedes": null,
-    "note": "公式の自己記述は「The self-improving AI agent」。持続メモリ・学習ループ・スケジューリング・メッセージングゲートウェイを持つ常時稼働エージェントで、モデルではなくエージェント実行ソフトウェア。MIT で無料。BYOK 可（キーはローカル ~/.hermes/.env、任意の OpenAI 互換エンドポイントとローカルモデルにも対応）。CLI/TUI・デスクトップ・ゲートウェイ常駐、実行バックエンドは local/Docker/SSH/Modal/Daytona/Vercel Sandbox。Nous Portal は任意（Free は無料モデルのみ）。Hermes 4 等の同社モデルファミリーとは別物。補完調査で筆頭候補とされた。（2026-10-31 の補完調査で一次情報を確認。評価項目：インターフェース、実行場所、BYOK、役割境界、管理のしやすさ）"
+    "note": "公式の自己記述は「The self-improving AI agent」。持続メモリ・学習ループ・スケジューリング・メッセージングゲートウェイを持つ常時稼働エージェントで、モデルではなくエージェント実行ソフトウェア。MIT で無料。BYOK 可（キーはローカル ~/.hermes/.env、任意の OpenAI 互換エンドポイントとローカルモデルにも対応）。CLI/TUI・デスクトップ・ゲートウェイ常駐、実行バックエンドは local/Docker/SSH/Modal/Daytona/Vercel Sandbox。Nous Portal は任意（Free は無料モデルのみ）。Hermes 4 等の同社モデルファミリーとは別物。補完調査で筆頭候補とされた。（2026-10-31 の補完調査で一次情報を確認。評価項目：インターフェース、実行場所、BYOK、役割境界、管理のしやすさ） 評価記録 evaluations/2026-10-31-hermes-agent.md（2026-10-31。評価は当初予定の 2026-11-01 から前倒しして開始し同日完了）。判定： 本体の全面導入は見送り、メッセージングゲートウェイの限定導入は採用候補（試行へ。試行前に akapen 整合が前提、時間枠 2026-11-22）、学習ループ・Honcho・サーバーレス実行は保留。Nous Portal の有料ティア月額（Plus $20／Super $100／Ultra $200）も一次確認済み。"
   },
   {
     "id": "nanobot",

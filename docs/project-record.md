@@ -78,6 +78,7 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 
 ## 進捗
 
+- 2026-10-31: パーソナルAIエージェント候補の評価を開始し、筆頭候補 hermes-agent の評価を同日完了した（当初予定の 2026-11-01 から前倒し）。評価記録は evaluations/2026-10-31-hermes-agent.md。判定： 本体の全面導入（第二の常駐エージェント化）は見送り、メッセージングゲートウェイの限定導入は採用候補（試行へ）、学習ループの思想・Honcho・サーバーレス実行は保留。試行は akapen 整合が前提で、時間枠は 2026-11-22。登録簿の hermes-agent は「採用候補」へ進めた。
 - 2026-10-31: パーソナルAIエージェントの補完調査（Hermes Agent の分類と候補の漏れの確認）を受け、候補10件を追加登録した（hermes-agent、nanobot、nanoclaw、zeroclaw、ironclaw、moltis、qwenpaw、picoclaw、周辺候補として leon、khoj）。登録簿は合計19件。Hermes Agent は Nous Research のエージェント実行ソフトウェアで、MIT・BYOK 可（キーはローカル保管）と一次情報で確認され、筆頭候補とされた。追加候補はいずれも公式リポジトリでオープンソースと BYOK が確認できたもの。Manus は無料枠のあるホスト型として別枠（未登録）、Instinct は一次情報で無料性が未確認のため登録していない。調査の正本は ~/workspace/research_notes/personal-ai-agent-category-survey-supple-20261031-1053/report.md。
 
 - 2026-10-29: 雛形 v2.0.2 を取り込んだ（patch。内容は muse-template の release.yml の BREAKING CHANGE フッタ判定の是正であり、patch はそのまま伝える区分のため取り込んだ）
@@ -99,7 +100,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - 保留事項の配線（雛形 v1.4.0 で追加）: 発動条件や期限（時間枠）を持つ保留事項は、その行に「配線先: <種別>:<対象>」（種別は mechanism／repo-doc／local-doc）の宣言を書き、発動時点で構造的に読まれる文書に、この記録のファイル名と「配線先:」ラベルを同じ行に含むポインタ行を置く。期限は「時間枠: YYYY-MM-DD」で同じ行に宣言する。条件を書いただけでは配線したことにならない。
 - 時間枠を持たない保留試行（試行2・試行3・試行4）は、週次監査が情報行で棚卸しする対象である（source-evaluation スキルの時間枠の原則による）。棚卸しで長期間発動しないことが続けば、対象や条件の見直しを検討する
 - [ ] 月次確認（knowledge-sources-monthly-check、初回 2026-11-01）の結果を確認する
-- [ ] パーソナルAIエージェント候補の評価を行う。登録済みは13件（openclaw、copilotkit-opendots、openbot、hermes-agent、nanobot、nanoclaw、zeroclaw、ironclaw、moltis、qwenpaw、picoclaw）と周辺候補2件（leon、khoj）、いずれも未評価。補完調査の示唆では hermes-agent と qwenpaw が「完全無料運用」の公式裏付けが最も明確で優先候補。openclaw は BYOK が二次情報のみ、copilotkit-opendots と openbot は BYOK が未確認のため、各評価で最初に確認する。評価の論点は各登録項目の note が正本で、ここには複写しない。採用先の想定は共有環境であり、試行に進む場合は source-evaluation スキルの guardrail（重い採用は akapen でユーザーと整合してから）に従う。評価は 2026-11-01 に hermes-agent から開始する（月次確認は検出と登録のみで評価を担わないため、開始はこの日付で区切る）
+- [ ] パーソナルAIエージェント候補の評価を行う。登録済みは13件（openclaw、copilotkit-opendots、openbot、hermes-agent、nanobot、nanoclaw、zeroclaw、ironclaw、moltis、qwenpaw、picoclaw）と周辺候補2件（leon、khoj）。hermes-agent は評価済みで、その他は未評価。補完調査の示唆では hermes-agent と qwenpaw が「完全無料運用」の公式裏付けが最も明確で優先候補。openclaw は BYOK が二次情報のみ、copilotkit-opendots と openbot は BYOK が未確認のため、各評価で最初に確認する。評価の論点は各登録項目の note が正本で、ここには複写しない。採用先の想定は共有環境であり、試行に進む場合は source-evaluation スキルの guardrail（重い採用は akapen でユーザーと整合してから）に従う。評価は 2026-10-31 に前倒しして開始し、hermes-agent は同日評価済み（残りは候補12件と周辺候補2件。次は qwenpaw を 2026-11-01 に開始する）
+- [ ] Hermes Agent のゲートウェイ限定試行を開始する（評価記録 evaluations/2026-10-31-hermes-agent.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-22）
 - [ ] 保留中の試行は発動条件が満たされたら開始する（各試行の発動条件と配線先宣言は評価記録が正であり、ここには複写しない）
 
 ## ファイルパス
