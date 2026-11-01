@@ -406,5 +406,17 @@
     "status": "未評価",
     "supersedes": null,
     "note": "2026-11-01 の月次確認で新規登録。Anthropic Engineering の記事。エージェント規模の開発（1日3万件超のマージ）に対応するため git から自社製バージョン管理システム Scion へ移行した事例で、エージェントを前提とした開発基盤の設計思想が主題。記事自身が Scion は各組織がそのまま採用できるものではなく公開版も作らないと明記しているため、評価では設計思想の参照としての価値と私たちの規模への適合を分けて判断すること。日付は記事ページの Additional Details の表示から取得（Published 2026-10-13、Updated 2026-10-20）。"
+  },
+  {
+    "id": "pstack",
+    "title": "pstack（Lauren Tan のエージェント作業原則・スキル集プラグイン）",
+    "url": "https://github.com/cursor/plugins/tree/main/pstack",
+    "publisher": "Lauren Tan（poteto）／cursor/plugins リポジトリで配布",
+    "published": null,
+    "updated": null,
+    "category": "ハーネス／コーディングエージェント（作業原則・スキル集）",
+    "status": "採用候補",
+    "supersedes": null,
+    "note": "原典ページに発行日・更新日の表示が無いため published／updated は null とし、日付情報は本 note に置く。リポジトリ（cursor/plugins）の pstack パス追加は 2026-05-23（段2補完調査 S1 がコミット履歴で実測）。版は plugin.json の版番号でのみ管理され（タグ・リリースなし）、取り込み元の版は 0.15.36（2026-11-01 に S1 が実測、2026-11-02 に再確認： plugin.json の version は 0.15.36、pstack パスの最新コミットは c742dd61706f（2026-10-27））。評価記録は evaluations/2026-11-02-pstack.md。環境構築の段3項目4の決定により全面導入は見送り、原則とスキル文書の部分導入を項目ごとに判定した結果、採用候補は原則2件（attack-the-premise、explain-the-number。後者は benchmark-checklist と対）であり、status は採用候補とした。試行の定義と月次差分確認の配線は、評価記録と docs/project-record.md の「次のアクション」が正。追随方法は版固定＋月次差分確認（T2）を基本とし、原則のみの項目は四半期確認（T3）または追随しない（T4）も可。実行コード（statechart）は文章と分けて依存として扱い、本評価では取り込まない。"
   }
 ]

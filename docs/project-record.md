@@ -163,6 +163,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [ ] Hermes Agent のゲートウェイ限定試行を開始する（評価記録 evaluations/2026-10-31-hermes-agent.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-22）
 - [ ] 保留中の試行は発動条件が満たされたら開始する（各試行の発動条件と配線先宣言は評価記録が正であり、ここには複写しない）
 
+- [ ] pstack 部分導入の試行と差分確認を行う（取り込み元 0.15.36。知識源の月次確認では版番号と取り込み済みファイルの blob sha の変化を検出して報告し、差分の採否はメインが判断する。試行と評価の定義は evaluations/2026-11-02-pstack.md が正。配線先: repo-doc:knowledge-sources/docs/project-record.md。時間枠: 2026-12-31）
+
 ## ファイルパス
 
 - 登録簿: data/sources.json
