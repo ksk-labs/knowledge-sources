@@ -166,7 +166,7 @@
 
 ## 試行案（アイデア #1、提案）
 
-- **次のアクション（宣言行）**: - [ ] @anthropic-ai/sandbox-runtime の限定導入試行を実施する。Pipali 評価アイデア #3（サンドボックス権限モデルの設計取り込み試行）の実施手段として、その着手判断時にあわせて開始する。試行前に akapen でユーザーと整合することが前提（配線先: repo-doc:knowledge-sources/docs/project-record.md、時間枠: 2027-02-28）
+- **次のアクション（宣言行）**: - [x] @anthropic-ai/sandbox-runtime の限定導入試行を実施する。Pipali 評価アイデア #3（サンドボックス権限モデルの設計取り込み試行）の実施手段として、その着手判断時にあわせて開始する。試行前に akapen でユーザーと整合することが前提（配線先: repo-doc:knowledge-sources/docs/project-record.md、時間枠: 2027-02-28）（実施済み: 2026-11-01 に環境構築の段4 T1 として実施し、ネットワーク制御が要る実行への sandbox-runtime 限定導入を含む用途別の併用を決定・導入・検証まで完了したため、本項目は完了として閉じる。決定と運用の正本は ai-base-expansion-and-personal-ai-agent-survey の決定記録 files/sandbox-isolation-decision.md と muse-workspace の sandbox/）
 - **最小範囲**：対象は**信頼できない入力を扱う非対話の実行1種**に限る。具体例は「評価・調査で取得した第三者リポジトリのコード（テスト／ビルド／スクリプト）の実行」で、作業ディレクトリは専用の1か所、対象コマンドは定型のものに限る。OpenCode の TUI 自体、ブラウザ操作、資格情報を使うタスクは試行範囲に含めない。
   - 導入の形：srt は版を固定（試行開始時点の最新安定タグを記録し、試行中は上げない）して、**許可書込パスの外**のグローバル接頭辞へ入れる。設定ファイルは1か所に置いて版管理し、変更は記録を伴う手順に限る（エージェントが自分で境界を広げられない形にする）。
   - ポリシーの雛形：書込は作業ディレクトリのみ。ネットワークは既定なし（対象タスクに必要な場合のみ、必要なドメイン＋ポートを明記し、`deniedResolvedAddresses` に私的アドレス帯を明記）。読み取りは `~/.ssh`、`~/.aws`、`.env` 類、Muse の資格情報の保管場所、ユーザーの個人領域を **literal なパス指定で** denyRead する（Linux の glob 意味論を避ける）。弱める設定（`enableWeakerNestedSandbox`、`allowNestedUserNamespaces`、`enableWeakerNetworkIsolation`、`allowAppleEvents`、`filesystem.disabled` 相当）はすべてオフに固定する。資格情報の mask は使わない（対象タスクに資格情報を持ち込まない）。

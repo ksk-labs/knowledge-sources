@@ -162,7 +162,7 @@
 
 ## 試行案（アイデア #1、提案）
 
-- **次のアクション（宣言行）**: - [ ] OpenRouter の無料枠だけを使う補助供給の試行を実施する。試行前に akapen でユーザーと整合することが前提（配線先: repo-doc:knowledge-sources/docs/project-record.md、時間枠: 2027-01-31）
+- **次のアクション（宣言行）**: - [ ] OpenRouter の無料枠だけを使う補助供給の試行を実施する。試行前に akapen でユーザーと整合することが前提。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 2027-01-31
 - **最小範囲**：Muse 専用アカウントで OpenRouter のアカウントを1つ作り（登録情報は ~/IDENTITY.md の正本から取る。パスワードは Secure Vault へ保管し照合する）、API キーを1つ発行して OpenCode の組み込みプロバイダとして接続する。対象は**機微でない委任タスク**（公開情報の調査、公開コードの生成・整形など、ユーザーの個人情報・正本データ・資格情報を含まないもの）に限る。モデルは `:free` の固定 slug を2〜3個に限る。
   - 固定する設定：クレジットは購入しない（購入歴を作らない。自動トップアップは無効）。キーにはクレジット上限を設定する（上限の単位は USD で、残高ゼロでも上限の宣言自体は置く）。アカウントのプライバシー設定では Private Input & Output Logging と OpenRouter Use of Inputs/Outputs の両方をオフに保つ。学習トグルはオフ。OpenCode 側のモデル定義では `options.provider` に `data_collection: "deny"` を固定し、ZDR エンドポイントがあるモデルでは `zdr: true` の可否を記録する。
   - 使わないもの：BYOK、`openrouter/auto`、Free Models Router、Web 検索等のサーバーツール（ZDR の対象外のため）、有料モデル。

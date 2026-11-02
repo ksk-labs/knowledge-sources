@@ -148,11 +148,11 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [ ] Pipali のサンドボックス権限モデルの設計取り込み試行を開始する（評価記録 evaluations/2026-10-31-pipali.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。先行試行の判定後に着手判断をし、試行前に akapen でユーザーと整合することが前提。時間枠: 2027-02-28）。実施手段は sandbox-runtime 評価（evaluations/2026-10-31-anthropic-sandbox-runtime.md）で srt 本体に確定し、試行は一本化した（成功条件は同評価の試行案が正）
 - [x] @anthropic-ai/sandbox-runtime の評価を行う（2026-10-31 に前倒しで開始し同日完了。評価記録 evaluations/2026-10-31-anthropic-sandbox-runtime.md。判定は採用候補（試行へ）1件で、試行は Pipali の設計取り込み試行と一本化した）
 - [x] Model Context Protocol（MCP）を連携規格として評価する（開始日: 2026-10-31。評価記録 evaluations/2026-10-31-modelcontextprotocol.md。判定は3軸で、設計規律の取り込みとローカル読み取り専用 stdio サーバー化が採用候補（試行へ）、公開サーバーの利用は保留）
-- [ ] MCP 試行その1（コネクタ設計への MCP 規律の取り込み）: 発動条件は「次の新規コネクタ／ヘルパーの作成時」で、その作成自体を試行対象とし、既存の ACI 机上点検に MCP 由来の点検項目を束ねて適用する。成功条件・範囲は評価記録の試行 #1 が正。時間枠: 2027-03-31（配線先: repo-doc:knowledge-sources/docs/project-record.md）
-- [ ] MCP 試行その2（読み取り専用 MCP サーバーの試作）: 正本データ1件（media-taste の JSON を想定）への読み取り専用 stdio サーバー1本と手持ちの MCP クライアントからの接続確認まで。成功条件・範囲は評価記録の試行 #5 が正。公開（リモート／Registry 登録）は範囲に含めない。時間枠: 2027-04-30（配線先: repo-doc:knowledge-sources/docs/project-record.md）
-- [ ] MCP の再評価は、再評価条件（公式 MCP サーバーのみのサービス出現、次の仕様改訂または 2026-07-28 移行の一巡、Registry の GA、自前の道具の消費者の具体化）のいずれかが満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] MCP 試行その1（コネクタ設計への MCP 規律の取り込み）: 発動条件は「次の新規コネクタ／ヘルパーの作成時」で、その作成自体を試行対象とし、既存の ACI 机上点検に MCP 由来の点検項目を束ねて適用する。成功条件・範囲は評価記録 evaluations/2026-10-31-modelcontextprotocol.md の試行 #1 が正。時間枠: 2027-03-31（配線先: repo-doc:knowledge-sources/docs/project-record.md）
+- [x] MCP 試行その2（読み取り専用 MCP サーバーの試作）: 正本データ1件（media-taste の JSON を想定）への読み取り専用 stdio サーバー1本と手持ちの MCP クライアントからの接続確認まで。成功条件・範囲は評価記録 evaluations/2026-10-31-modelcontextprotocol.md の試行 #5 が正。公開（リモート／Registry 登録）は範囲に含めない。時間枠: 2027-04-30（配線先: repo-doc:knowledge-sources/docs/project-record.md）（2026-11-02 に環境構築の段4 T6 として試行完了。実施時の対象は Muse の作業用台帳3件で、テスト 19/19 合格。本行は完了として閉じる）
+- [ ] MCP の再評価は、評価記録 evaluations/2026-10-31-modelcontextprotocol.md の再評価条件（公式 MCP サーバーのみのサービス出現、次の仕様改訂または 2026-07-28 移行の一巡、Registry の GA、自前の道具の消費者の具体化）のいずれかが満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 - [x] OpenCode（opencode）の評価を行う（2026-10-31 完了。評価記録 evaluations/2026-10-31-opencode.md）
-- [ ] OpenCode の権限設定の最小導入と版の現行化の試行を開始する（評価記録 evaluations/2026-10-31-opencode.md の試行案が正本。配線先: local-doc:~/AGENTS.md。版の変更を含むため、試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-30）
+- [x] OpenCode の権限設定の最小導入と版の現行化の試行を開始する（評価記録 evaluations/2026-10-31-opencode.md の試行案が正本。配線先: local-doc:~/AGENTS.md。版の変更を含むため、試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-30）（2026-11-01 に実施済み。結果は評価記録の「試行結果（2026-11-01 実施）」節が正。本行は完了として閉じる）
 - [ ] OpenCode の契約プラン名と Extra Usage の現在設定を確認する（評価記録 evaluations/2026-10-31-opencode.md の未確認事項への対応で、資源の月次確認の場で Console の実測として行う。配線先: repo-doc:muse-workspace/docs/project-record.md。時間枠: 2026-11-30）
 - [ ] brainmaxxing 試行 #2（書き込み時の振り分け＋耐久性テストの取り込み）を行う: 最小範囲と成功条件は evaluations/2026-10-31-brainmaxxing.md の試行案が正。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 2027-01-31
 - [ ] brainmaxxing 試行 #3（meditate 型のメモリ監査の取り込み）を行う: 最小範囲と成功条件は evaluations/2026-10-31-brainmaxxing.md の試行案が正。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 2027-02-28
@@ -165,6 +165,19 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [ ] 保留中の試行は発動条件が満たされたら開始する（各試行の発動条件と配線先宣言は評価記録が正であり、ここには複写しない）
 
 - [ ] pstack 部分導入の試行と差分確認を行う（取り込み元 0.15.36。知識源の月次確認では版番号と取り込み済みファイルの blob sha の変化を検出して報告し、差分の採否はメインが判断する。試行と評価の定義は evaluations/2026-11-02-pstack.md が正。配線先: repo-doc:knowledge-sources/docs/project-record.md。時間枠: 2026-12-31。差分確認の対象ファイル: pstack/skills/principle-attack-the-premise/SKILL.md、pstack/skills/principle-explain-the-number/SKILL.md、pstack/skills/benchmark-checklist/SKILL.md。各ファイルの blob sha は evaluations/2026-11-02-pstack.md の第2節が正）
+- [ ] Cline の再評価は、評価記録 evaluations/2026-10-31-cline.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] CopilotKit／OpenDots の再評価は、評価記録 evaluations/2026-10-31-copilotkit-opendots.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] Cursor の再評価は、評価記録 evaluations/2026-10-31-cursor.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] Goose の保留事項（アイデア #2、#5）と再評価は、評価記録 evaluations/2026-10-31-goose.md の発動条件・再評価条件が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] Leon の再評価は、評価記録 evaluations/2026-10-31-leon.md の発動条件が満たされた場合に行う。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] Letta の保留事項（保留 #3）の再評価は、評価記録 evaluations/2026-10-31-letta.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] LiteLLM の再評価（2件）は、評価記録 evaluations/2026-10-31-litellm.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] Mem0 の再評価は、評価記録 evaluations/2026-10-31-mem0.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] Moltis の再評価は、評価記録 evaluations/2026-10-31-moltis.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] n8n の再評価（判定 #2、#5）は、評価記録 evaluations/2026-10-31-n8n.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] OpenBot の再評価は、評価記録 evaluations/2026-10-31-openbot.md の再評価のトリガが満たされた場合に行う。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] PicoClaw の再評価は、評価記録 evaluations/2026-10-31-picoclaw.md の再評価条件が満たされた場合に開始する。検出は知識源の月次確認が担う。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
+- [ ] Google Antigravity の再評価は、評価記録 evaluations/2026-11-02-google-antigravity.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 
 ## ファイルパス
 

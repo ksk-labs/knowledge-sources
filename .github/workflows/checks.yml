@@ -50,6 +50,9 @@ jobs:
           /tmp/semgrep-venv/bin/pip install semgrep==1.182.1
           /tmp/semgrep-venv/bin/semgrep scan --config p/ci --error --quiet
 
+      - name: 試行配線の検査
+        run: python3 scripts/check_trial_wiring.py
+
   environment:
     runs-on: ubuntu-latest
     steps:
