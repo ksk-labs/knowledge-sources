@@ -27,12 +27,15 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 
 ## 構成
 
-<!-- structure-top: .editorconfig, .env.example, .github, .gitignore, AGENTS.md, README.md, data, docs, evaluations, scripts -->
+<!-- structure-top: .editorconfig, .env.example, .github, .gitignore, .pyre_configuration, .pysa-models, .python-version, AGENTS.md, README.md, data, docs, evaluations, pyproject.toml, requirements.txt, scripts -->
 
 - `data/sources.json`: 知識源の登録簿（スキーマは AGENTS.md の常駐命令を参照）
 - `evaluations/`: 評価記録。`YYYY-MM-DD-<slug>.md`、調査レポートの形式＋固定の評価観点
 - `docs/`: この記録と、雛形から受け継いだテンプレート類
 - `scripts/`: 雛形のフックとセットアップ（土台）
+- `.pyre_configuration`: Pysa（データフロー解析、評価関数 ci-pysa）の設定
+- `.pysa-models/`: Pysa のリポジトリ内 taint モデル
+- `.python-version`、`pyproject.toml`、`requirements.txt`: Python バンドル（muse-workspace の ecosystems/python から取り込み。対象の Python ファイルは scripts/check_trial_wiring.py で、標準ライブラリのみを使う）
 
 配置ルール:
 
