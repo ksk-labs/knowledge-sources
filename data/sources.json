@@ -418,5 +418,17 @@
     "status": "試行中",
     "supersedes": null,
     "note": "原典ページに発行日・更新日の表示が無いため published／updated は null とし、日付情報は本 note に置く。リポジトリ（cursor/plugins）の pstack パス追加は 2026-05-23（段2補完調査 S1 がコミット履歴で実測）。版は plugin.json の版番号でのみ管理され（タグ・リリースなし）、取り込み元の版は 0.15.36（2026-11-01 に S1 が実測、2026-11-02 に再確認： plugin.json の version は 0.15.36、pstack パスの最新コミットは c742dd61706f（2026-10-27））。評価記録は evaluations/2026-11-02-pstack.md。環境構築の段3項目4の決定により全面導入は見送り、原則とスキル文書の部分導入を項目ごとに判定した結果、採用候補は原則2件（attack-the-premise、explain-the-number。後者は benchmark-checklist と対）であり、status は採用候補とした。試行の定義と月次差分確認の配線は、評価記録と docs/project-record.md の「次のアクション」が正。追随方法は版固定＋月次差分確認（T2）を基本とし、原則のみの項目は四半期確認（T3）または追随しない（T4）も可。実行コード（statechart）は文章と分けて依存として扱い、本評価では取り込まない。 2026-11-02 に取り込みを実施し試行を開始した（取り込み先: ~/COORDINATOR_CRITERIA.md v1.1 の基準1 手順3 分類 (d) と §1.6、~/workspace/custom-skills/benchmark-checklist/）。"
+  },
+  {
+    "id": "jules",
+    "title": "Jules（Google の非同期コーディングエージェント）",
+    "url": "https://jules.google/",
+    "publisher": "Google（Google Labs）",
+    "published": null,
+    "updated": null,
+    "category": "ハーネス／コーディングエージェント",
+    "status": "評価済み",
+    "supersedes": null,
+    "note": "GitHub リポジトリを Google のクラウド VM にクローンし、計画の提示と承認を経てコード変更とプルリクエスト作成までを自律的に行う非同期コーディングエージェント。登録の経緯: 2026-11-01 のクラウドエージェント調査で「無料枠が豊富と言える完成品は実質 Jules のみ（無料 15 タスク/日・同時 3 件）」と結論し、レジストリへの登録・評価が未実施の課題として残っていた。2026-11-02 に登録と評価を実施した。一次確認の要点（2026-11-02、公式原文）: 無料枠は 15 タスク/日（rolling 24 時間）・同時 3 件・Gemini 2.5 Pro で、調査時の数値と一致した。有料側は単独販売ではなく Google AI プランの特典で、Pro は 100 タスク/日・同時 15 件、Ultra は 300 タスク/日・同時 60 件。面は Web、CLI（Jules Tools）、REST API（v1alpha、alpha の明記あり）。モデルは Gemini のみで BYOK は無い。決定的な事実: 公式 changelog「Jules Turndown」（2026-10-29）で、2026-11-11 に読み取り専用化し 2026-12-31 に終了することが発表済みであり、学びは Google Antigravity へ統合される。したがって採用候補にはなり得ず、判定は導入の見送りと設計思想の参照の保留で、status は評価済みとした。評価記録は evaluations/2026-11-02-jules.md。製品ページに発行日・更新日の表示が無いため published／updated は null とし、経緯の日付（2024-12-11 発表、2025-08-06 正式提供開始、2026-10-29 終了発表）は評価記録の系譜に記録した。"
   }
 ]
