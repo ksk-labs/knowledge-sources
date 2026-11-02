@@ -442,5 +442,17 @@
     "status": "評価済み",
     "supersedes": null,
     "note": "エージェントが編集・ターミナル・ブラウザをまたいで計画、実行、検証を自律的に行い、成果物（Artifacts）で人が検証するエージェント型開発プラットフォーム。面は Antigravity App（2.0、デスクトップ）、Antigravity CLI、Antigravity IDE、Antigravity SDK（Python）の4つと IDE 拡張群。登録の経緯: Jules の評価（evaluations/2026-11-02-jules.md）で、公式 changelog「Jules Turndown」（2026-10-29）が Jules の学びは Google Antigravity へ反映されると表明していることが分かり、「調査・評価で得た有益な情報も追う」規則により後継を同じパイプラインで登録した。2026-11-02 に登録と一次情報の整理を実施した（試行・採用の判断はしていない。判定は保留2件）。一次確認の要点（2026-11-02、公式原文）: 個人向けは $0/月で Generally Available、Tab 補完と Command リクエストは無制限、エージェント利用は週次リフレッシュの割り当ての範囲内だが、割り当ての具体的な数値は公式に公開されていない。有料側は Antigravity 専用プランではなく Google AI プランの特典で、Pro は割り当てが5時間ごとにリフレッシュし超過分は AI クレジットで賄える。モデルは無料では Gemini 3.8 Flash が中核で、Claude Sonnet 4.6、Claude Opus 4.6、GPT-OSS-120b は 2026-11-02 に削除予定と公式モデルページに明記されている。BYOK は公式ドキュメントが「現在サポートなし」と明記する。Jules と違い実行はローカル中心であり、Jules のクラウド背景タスクがどう届くかは公式に示されていない。評価記録は evaluations/2026-11-02-google-antigravity.md。製品ページに発行日・更新日の表示が無いため published／updated は null とし、経緯の日付（2025-11-20 発表、2026-05-19 の Google I/O 2026 で 2.0 化）は評価記録の系譜に記録した。"
+  },
+  {
+    "id": "bend2",
+    "title": "Bend（Bend2、bendlang/bend）",
+    "url": "https://github.com/bendlang/bend",
+    "publisher": "bendlang（HigherOrderCO）",
+    "published": null,
+    "updated": null,
+    "category": "検証／観測可能性",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "言語・実行基盤（形式検証可能なコードベースの実験候補）。彼女の形：実験対象として Project の1つに並行稼働（2026-09-25 の一次記録）。私たちの扱い：未評価。評価の観点は (1) 証明による出荷可否の運用が CI＋評価関数＋レビューと比べて検出と手数をどう変えるか、(2) Rust ツールチェーン導入を含む維持コスト、(3) 主言語 Python の資産との相互運用の不在をどう扱うか。Bend 1（並列言語）と Bend2（証明の言語）は別物として扱い、混同しない。2026-11-02 のユーザー決定（是正プログラム R-33）により登録のみを行った。実験の開始点は、「形式検証で守るべき中核を持つ部品」の需要が発生し、R-03（形式検証の生成）の試行対象が決まった時点。published／updated はリポジトリのページ表示から取れないため null とした"
   }
 ]
