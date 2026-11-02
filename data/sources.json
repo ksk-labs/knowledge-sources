@@ -430,5 +430,17 @@
     "status": "評価済み",
     "supersedes": null,
     "note": "GitHub リポジトリを Google のクラウド VM にクローンし、計画の提示と承認を経てコード変更とプルリクエスト作成までを自律的に行う非同期コーディングエージェント。登録の経緯: 2026-11-01 のクラウドエージェント調査で「無料枠が豊富と言える完成品は実質 Jules のみ（無料 15 タスク/日・同時 3 件）」と結論し、レジストリへの登録・評価が未実施の課題として残っていた。2026-11-02 に登録と評価を実施した。一次確認の要点（2026-11-02、公式原文）: 無料枠は 15 タスク/日（rolling 24 時間）・同時 3 件・Gemini 2.5 Pro で、調査時の数値と一致した。有料側は単独販売ではなく Google AI プランの特典で、Pro は 100 タスク/日・同時 15 件、Ultra は 300 タスク/日・同時 60 件。面は Web、CLI（Jules Tools）、REST API（v1alpha、alpha の明記あり）。モデルは Gemini のみで BYOK は無い。決定的な事実: 公式 changelog「Jules Turndown」（2026-10-29）で、2026-11-11 に読み取り専用化し 2026-12-31 に終了することが発表済みであり、学びは Google Antigravity へ統合される。したがって採用候補にはなり得ず、判定は導入の見送りと設計思想の参照の保留で、status は評価済みとした。評価記録は evaluations/2026-11-02-jules.md。製品ページに発行日・更新日の表示が無いため published／updated は null とし、経緯の日付（2024-12-11 発表、2025-08-06 正式提供開始、2026-10-29 終了発表）は評価記録の系譜に記録した。"
+  },
+  {
+    "id": "antigravity",
+    "title": "Google Antigravity（Google のエージェント型開発プラットフォーム）",
+    "url": "https://antigravity.google/",
+    "publisher": "Google",
+    "published": null,
+    "updated": null,
+    "category": "ハーネス／コーディングエージェント",
+    "status": "評価済み",
+    "supersedes": null,
+    "note": "エージェントが編集・ターミナル・ブラウザをまたいで計画、実行、検証を自律的に行い、成果物（Artifacts）で人が検証するエージェント型開発プラットフォーム。面は Antigravity App（2.0、デスクトップ）、Antigravity CLI、Antigravity IDE、Antigravity SDK（Python）の4つと IDE 拡張群。登録の経緯: Jules の評価（evaluations/2026-11-02-jules.md）で、公式 changelog「Jules Turndown」（2026-10-29）が Jules の学びは Google Antigravity へ反映されると表明していることが分かり、「調査・評価で得た有益な情報も追う」規則により後継を同じパイプラインで登録した。2026-11-02 に登録と一次情報の整理を実施した（試行・採用の判断はしていない。判定は保留2件）。一次確認の要点（2026-11-02、公式原文）: 個人向けは $0/月で Generally Available、Tab 補完と Command リクエストは無制限、エージェント利用は週次リフレッシュの割り当ての範囲内だが、割り当ての具体的な数値は公式に公開されていない。有料側は Antigravity 専用プランではなく Google AI プランの特典で、Pro は割り当てが5時間ごとにリフレッシュし超過分は AI クレジットで賄える。モデルは無料では Gemini 3.8 Flash が中核で、Claude Sonnet 4.6、Claude Opus 4.6、GPT-OSS-120b は 2026-11-02 に削除予定と公式モデルページに明記されている。BYOK は公式ドキュメントが「現在サポートなし」と明記する。Jules と違い実行はローカル中心であり、Jules のクラウド背景タスクがどう届くかは公式に示されていない。評価記録は evaluations/2026-11-02-google-antigravity.md。製品ページに発行日・更新日の表示が無いため published／updated は null とし、経緯の日付（2025-11-20 発表、2026-05-19 の Google I/O 2026 で 2.0 化）は評価記録の系譜に記録した。"
   }
 ]
