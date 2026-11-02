@@ -168,6 +168,7 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [ ] 保留中の試行は発動条件が満たされたら開始する（各試行の発動条件と配線先宣言は評価記録が正であり、ここには複写しない）
 
 - [ ] pstack 部分導入の試行と差分確認を行う（取り込み元 0.15.36。知識源の月次確認では版番号と取り込み済みファイルの blob sha の変化を検出して報告し、差分の採否はメインが判断する。試行と評価の定義は evaluations/2026-11-02-pstack.md が正。配線先: repo-doc:knowledge-sources/docs/project-record.md。時間枠: 2026-12-31。差分確認の対象ファイル: pstack/skills/principle-attack-the-premise/SKILL.md、pstack/skills/principle-explain-the-number/SKILL.md、pstack/skills/benchmark-checklist/SKILL.md。各ファイルの blob sha は evaluations/2026-11-02-pstack.md の第2節が正）
+- [ ] pstack R-16 試行群（試行2、試行3、試行4、試行5、試行6、試行7、試行8、試行9、試行10）を、発動条件に当たる場面の発生時に実施し、評価記録の試行欄へ記録する（定義は evaluations/2026-11-02-pstack.md が正。配線先: repo-doc:knowledge-sources/docs/project-record.md。時間枠: 2027-01-31）
 - [ ] Cline の再評価は、評価記録 evaluations/2026-10-31-cline.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 - [ ] CopilotKit／OpenDots の再評価は、評価記録 evaluations/2026-10-31-copilotkit-opendots.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 - [ ] Cursor の再評価は、評価記録 evaluations/2026-10-31-cursor.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
