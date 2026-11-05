@@ -5,7 +5,7 @@
 - 作成日: 2026-10-27
 - 最終更新: 2026-10-29
 - セキュリティレベル: 標準
-- 雛形バージョン: v2.3.8
+- 雛形バージョン: v2.5.0
 
 ## 目的
 
@@ -81,6 +81,7 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 
 ## 進捗
 
+- 2026-11-06: 雛形 v2.5.0 を取り込んだ（行数チェックの伝播。checks.yml へ行数チェックのステップを追加し、scripts/check_line_counts.py・scripts/test_line_counts.py・scripts/line-count-baseline.json（version 2、実測生成）を追加。宣言の雛形バージョンを v2.3.8→v2.5.0 へ更新。AQ-034）。
 - 2026-11-04: Python 契約を 3.12.16 へ更新した（`.python-version` を 3.12.3 から変更）。理由: ubuntu-latest が Ubuntu 26.04 へ移行し、actions/python-versions のマニフェストに 3.12.3 の Ubuntu 26.04 向けビルドが無いため、checks の environment ジョブ（python-version-file で .python-version を参照）が「Python のセットアップ」で失敗する状態だった。muse-workspace で先行実施した修正（コミット e0a77267。3.12 系で 26.04 向けビルドがある最新パッチが 3.12.16）の伝播で、開始日 2026-11-09 の週次監査バッチから前倒しして実施した。リポジトリ内を grep し、3.12.3 の機能的な固定は .python-version のみであることを確認した（taint ジョブの浮動指定 "3.12" は対象外、過去の経緯の文面は書き換えない）。検証結果は muse-workspace のプロジェクト記録の伝播記録へ集約する。
 - 2026-10-31: 前倒しした評価として Letta（id `letta`）を評価し、評価記録 `evaluations/2026-10-31-letta.md` を作成、登録簿の status を「評価済み」へ進めた。判定は見送り3件・保留1件で採用候補は無い。メモリの正本を MemFS に置く案の見送りの決め手は、MemFS がエージェント自身の記憶であり、自律書換えと dreaming（背景のサブエージェントによる記憶統合）が人間の承認なしに適用される設計が中核にあること（公式文書が明記）で、書き手と承認の設計が私たちのメモリ運用と正面衝突する。Letta Code の第2ハーネス導入と MemFS の設計取り込みも見送り（後者は既存形とほぼ平行で増分が小さく、git 同期は個人メモリを GitHub へ上げない恒常ルールと衝突）。隔離した下請け「学習役」としての限定利用は保留（継続学習する常駐ペルソナの具体的な仕事の発生が発動条件）。一次事実として、旧世代の Python サーバーは退役し現行は letta-code であること、ローカルでは OpenCode Go が名前付きプロバイダとして使えることを確認した。検証では両リポジトリのスター数・ライセンス・作成日を GitHub メタデータでスポットチェックし一致した。これで層マップの残りの評価10件（brainmaxxing、cline、goose、mem0、letta、langfuse、n8n、litellm、openrouter、cursor）はすべて完了した。
 

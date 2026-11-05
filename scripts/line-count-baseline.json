@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "soft_target": {
+    "code": 300,
+    "docs": 300
+  },
+  "hard_cap": {
+    "code": 600,
+    "docs": 600
+  },
+  "over_cap": {},
+  "exceptions": {},
+  "excluded": []
+}
