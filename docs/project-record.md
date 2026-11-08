@@ -86,6 +86,7 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 ## 進捗
 
 - 2026-11-08: プロジェクト記録の常駐指示と履歴を分離した（Pocock フロー導入・段階3の展開）。冒頭に「読み方」節を置き、常駐指示の範囲（冒頭メタと目的・範囲・構成・運用ルールの4節）を明示した。規則の実質は変更していない。形の決定と根拠は ~/workspace/pocock-flow-adoption/STAGE3.md が正。
+検証記録: ~/workspace/goals/stalled-work-self-audit/hidden_files/aq-183-split-verification.md（対象: knowledge-sources プロジェクト記録の常駐指示と履歴の分離）
 - 2026-11-07: brainmaxxing 試行 #2（書き込み時の振り分け＋耐久性テストの取り込み）を開始した（着手判断。2026-11-01 のユーザー決定と 2026-11-03 の6論点決定により前提は揃っており、AQ-109 の処理として開始する）。判定文を ~/AGENTS.md へ設置した（問いと行き先の順序だけ）。試行 #2 の振り分け手順は muse-workspace README「仕事の開始と書き戻し」の「書き戻しの作法」へ追加した（muse-workspace PR #15、コミット 048c559c。2026-11-02 に正本化済みの同節の振り分け・耐久性テストの記述だけでは試行 #2 の行き先体系が不足していたため、群れ検証の指摘を受けて追加した）。試行運用期間は 2026-11-07〜2026-12-07（評価記録の「試験的に1か月運用する」による。時間枠 2027-01-31 は項目の期限のまま）。運用の記録は、書き込みごとの判定と行き先を当日ログへ（README の定めどおり）、試行期間中の振り分け結果の定型要約と試行末の集計（行き先ごとの件数・是正の有無）を本記録の試行 #2 の記録へ残す。登録簿 brainmaxxing の status を「試行中」へ進めた。（2026-11-08 追記: 仕組み化の到達層は (4) 文書のみ。判定の全文は本記録の試行 #2 の記録へ）
   検証記録: ~/workspace/goals/stalled-work-self-audit/hidden_files/aq-134-verify-record-2026-11-08.md（対象: brainmaxxing 試行 #2 の開始）
 - 2026-11-06: 雛形 v2.5.0 を取り込んだ（行数チェックの伝播。checks.yml へ行数チェックのステップを追加し、scripts/check_line_counts.py・scripts/test_line_counts.py・scripts/line-count-baseline.json（version 2、実測生成）を追加。宣言の雛形バージョンを v2.3.8→v2.5.0 へ更新。AQ-034）。
