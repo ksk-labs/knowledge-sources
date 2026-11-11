@@ -417,7 +417,7 @@
     "category": "ハーネス／コーディングエージェント（作業原則・スキル集）",
     "status": "試行中",
     "supersedes": null,
-    "note": "原典ページに発行日・更新日の表示が無いため published／updated は null とし、日付情報は本 note に置く。リポジトリ（cursor/plugins）の pstack パス追加は 2026-05-23（段2補完調査 S1 がコミット履歴で実測）。版は plugin.json の版番号でのみ管理され（タグ・リリースなし）、取り込み元の版は 0.15.36（2026-11-01 に S1 が実測、2026-11-02 に再確認： plugin.json の version は 0.15.36、pstack パスの最新コミットは c742dd61706f（2026-10-27））。評価記録は evaluations/2026-11-02-pstack.md。環境構築の段3項目4の決定により全面導入は見送り、原則とスキル文書の部分導入を項目ごとに判定した結果、採用候補は原則2件（attack-the-premise、explain-the-number。後者は benchmark-checklist と対）であり、status は採用候補とした。試行の定義と月次差分確認の配線は、評価記録と docs/project-record.md の「次のアクション」が正。追随方法は版固定＋月次差分確認（T2）を基本とし、原則のみの項目は四半期確認（T3）または追随しない（T4）も可。実行コード（statechart）は文章と分けて依存として扱い、本評価では取り込まない。 2026-11-02 に取り込みを実施し試行を開始した（取り込み先: ~/COORDINATOR_CRITERIA.md v1.1 の基準1 手順3 分類 (d) と §1.6、~/workspace/custom-skills/benchmark-checklist/）。"
+    "note": "原典ページに発行日・更新日の表示が無いため published／updated は null とし、日付情報は本 note に置く。リポジトリ（cursor/plugins）の pstack パス追加は 2026-05-23（段2補完調査 S1 がコミット履歴で実測）。版は plugin.json の版番号でのみ管理され（タグ・リリースなし）、取り込み元の版は 0.15.36（2026-11-01 に S1 が実測、2026-11-02 に再確認： plugin.json の version は 0.15.36、pstack パスの最新コミットは c742dd61706f（2026-10-27））。評価記録は evaluations/2026-11-02-pstack.md。環境構築の段3項目4の決定により全面導入は見送り、原則とスキル文書の部分導入を項目ごとに判定した結果、採用候補は原則2件（attack-the-premise、explain-the-number。後者は benchmark-checklist と対）であり、status は採用候補とした。試行の定義と月次差分確認の配線は、評価記録と docs/project-record.md の「次のアクション」が正。追随方法は版固定＋月次差分確認（T2）を基本とし、原則のみの項目は四半期確認（T3）または追随しない（T4）も可。実行コード（statechart）は文章と分けて依存として扱い、本評価では取り込まない。 2026-11-02 に取り込みを実施し試行を開始した（取り込み先: ~/COORDINATOR_CRITERIA.md v1.1 の基準1 手順3 分類 (d) と §1.6、~/workspace/custom-skills/benchmark-checklist/）。 2026-11-12 追記: 検証系スキルについて、2026-11-12 のユーザー決定（検証の深さの4点）により再評価した。create/maintain-verification-skill は本評価（2026-11-02）では裏付けとしたが、新しい評価 evaluations/2026-11-12-verification-depth.md で、会社 e2e の版を第一候補とする試行の比較対象（保留）へ位置づけ直した。create/maintain-formal-verification-skill は本評価では保留としたが、同評価で関門ガードの判定ロジックを対象とする形式検証の試行（試行3）の方法の参照として使うことが決まった。試行の定義は同評価記録が正。"
   },
   {
     "id": "jules",
@@ -454,5 +454,29 @@
     "status": "未評価",
     "supersedes": null,
     "note": "言語・実行基盤（形式検証可能なコードベースの実験候補）。彼女の形：実験対象として Project の1つに並行稼働（2026-09-25 の一次記録）。私たちの扱い：未評価。評価の観点は (1) 証明による出荷可否の運用が CI＋評価関数＋レビューと比べて検出と手数をどう変えるか、(2) Rust ツールチェーン導入を含む維持コスト、(3) 主言語 Python の資産との相互運用の不在をどう扱うか。Bend 1（並列言語）と Bend2（証明の言語）は別物として扱い、混同しない。2026-11-02 のユーザー決定（是正プログラム R-33）により登録のみを行った。実験の開始点は、「形式検証で守るべき中核を持つ部品」の需要が発生し、R-03（形式検証の生成）の試行対象が決まった時点。published／updated はリポジトリのページ表示から取れないため null とした"
+  },
+  {
+    "id": "e2e",
+    "title": "e2e（エージェント時代の検証レイヤー／e2e テストフレームワークと検証スキル）",
+    "url": "https://github.com/e2e-inc/e2e",
+    "publisher": "e2e-inc（公式サイト e2e.com）",
+    "published": "2026-07-22",
+    "updated": null,
+    "category": "検証／テスト",
+    "status": "採用候補",
+    "supersedes": [],
+    "note": "エージェント時代の e2e テストフレームワーク（Web／モバイル）。フレームワークは Apache-2.0 のオープンソースで無料であり、モデルの消費は利用者側の供給（サブスクリプション／API キー／ローカルモデル）で賄う。create-verification-skill は poteto の pstack の同名スキルを土台に、手組みのハーネスを e2e に置き換えた版であり（公式ドキュメントが明記）、プロジェクトローカルの verify-<app> スキルと Feature Map を生成し、引き渡し前に1回試行する。CLI は匿名の利用データを送信し、無効化の方法が公式に明記されている。GitHub メタデータ: 作成 2026-07-22（published はこの作成日に基づく）、リリース80件、スター約1.4万（2026-11-12 実測）。評価は evaluations/2026-11-12-verification-depth.md。2026-11-12 のユーザー決定により、アプリ向け検証スキルの試行の第一候補（採用候補）。試行の定義は同評価記録の試行1が正。私たちの基盤（Muse）は配布対象（Claude Code／Codex／Cursor）の外であり、取り込みは形の再構成として行う。"
+  },
+  {
+    "id": "thermos",
+    "title": "thermos（thermo-nuclear branch review。cursor/plugins のプラグイン）",
+    "url": "https://github.com/cursor/plugins/tree/main/thermos",
+    "publisher": "cursor/plugins で配布（プラグインのページに著者の明記なし）",
+    "published": null,
+    "updated": null,
+    "category": "レビュー／監査",
+    "status": "採用候補",
+    "supersedes": [],
+    "note": "thermo-nuclear branch review のプラグインであり、pstack とは別のプラグインである（2026-11-12 の一次確認で確定）。MIT。スキル3件（thermos＝統括、thermo-nuclear-review＝バグ・破損・セキュリティ等の深い監査、thermo-nuclear-code-quality-review＝保守性の厳格な監査）で構成され、git diff と変更ファイルの内容を対象に2つのサブエージェントを並列に走らせ、所見を統合する。評価は evaluations/2026-11-12-verification-depth.md。2026-11-12 のユーザー決定により、セキュリティ／正しさ特化の監査軸の試行対象（採用候補）。取り込みは Cursor プラグインの導入ではなく、観点とルーブリックを私たちのレビュー機構へ再構成する形である。試行の定義は同評価記録の試行2が正。"
   }
 ]
