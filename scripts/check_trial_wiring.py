@@ -11,6 +11,12 @@ WIRING_KEYWORDS = ("試行", "発動条件", "時間枠")
 LIST_ITEM_RE = re.compile(r"^\s*[-*] ")
 HEADING_RE = re.compile(r"^(#{1,6})\s*")
 TRIAL_NUM_RE = re.compile(r"試行\s*(\d+)")
+TRIAL_STATE_RE = re.compile(
+    r"^\s*[-*]\s+試行状態[:：]\s*試行\s*(\d+)\s*[=＝]\s*"
+    r"(未発動|発動済み|評価完了)\s*\((\d{4})-(\d{2})-(\d{2})\)"
+)
+TRIAL_STATE_HINT_RE = re.compile(r"^\s*[-*]\s+試行状態[:：]")
+CHECKBOX_RE = re.compile(r"^\s*[-*] \[[ xX]\]")
 
 
 def trial_pointer_re(num):
@@ -221,6 +227,70 @@ class Checker:
                     f"{prefix}: 期限を持たない保留事項（棚卸し対象）: {label}"
                 )
 
+    def check_trial_states(self, fname, lines):
+        # 試行ごとの機械可読な状態行（`- 試行状態: 試行N=<状態> (<日付>)` の
+        # 箇条書き）を読む。箇条書きの形に限定するのは、様式を説明する散文
+        # の中で同じ文字列に言及しても、状態行として誤読しないためである。
+        # 状態行が1行も無い記録は対象外とし、既存の評価記録へ遡及して
+        # 要求しない。状態行がある記録では、様式の誤り・重複・宣言の無い
+        # 状態行も問題とし、黙って検出が外れる形にしない。
+        prefix = f"{SELF_REPO}/{fname}"
+        clean = without_fenced_lines(lines)
+        states = {}
+        seen_state_line = False
+        for line in clean:
+            if not TRIAL_STATE_HINT_RE.search(line):
+                continue
+            seen_state_line = True
+            label = line.strip()[:60]
+            m = TRIAL_STATE_RE.search(line)
+            if not m:
+                self.problems.append(
+                    f"{prefix}: 試行状態行の様式が読み取れません（判定不能）: {label}"
+                )
+                continue
+            num = m.group(1)
+            try:
+                when = datetime.date(int(m.group(3)), int(m.group(4)), int(m.group(5)))
+            except ValueError:
+                self.problems.append(
+                    f"{prefix}: 試行状態行の日付が解釈できません（判定不能）: {label}"
+                )
+                continue
+            if num in states:
+                self.problems.append(f"{prefix}: 試行{num} の状態行が重複しています")
+                continue
+            states[num] = (m.group(2), when)
+        if not seen_state_line:
+            return
+        declared = set()
+        for line in clean:
+            if CHECKBOX_RE.match(line):
+                m_rep = TRIAL_NUM_RE.search(line)
+                if m_rep:
+                    declared.add(m_rep.group(1))
+        for num in sorted(states, key=int):
+            if num not in declared:
+                self.problems.append(
+                    f"{prefix}: 試行{num} の状態行がありますが、試行{num} の宣言がありません"
+                )
+        for num in sorted(declared | set(states), key=int):
+            if num not in states or states[num][0] != "評価完了":
+                continue
+            nxt = str(int(num) + 1)
+            if nxt not in declared and nxt not in states:
+                continue
+            if nxt not in states:
+                self.problems.append(
+                    f"{prefix}: 試行{num} が評価完了なのに、"
+                    f"試行{nxt} の状態行がありません（判定不能）"
+                )
+            elif states[nxt][0] == "未発動":
+                self.problems.append(
+                    f"{prefix}: 試行{num} が評価完了"
+                    f"（{states[num][1].isoformat()}）なのに、試行{nxt} が未発動です"
+                )
+
     def run(self):
         eval_dir = self.root / "evaluations"
         try:
@@ -244,6 +314,7 @@ class Checker:
                 if not any(k in item for k in WIRING_KEYWORDS):
                     continue
                 self.check_item(entry.name, item)
+            self.check_trial_states(entry.name, text.splitlines())
         return 1 if self.problems else 0
 
 
