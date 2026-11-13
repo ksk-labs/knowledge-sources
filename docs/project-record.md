@@ -201,8 +201,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [ ] Goose の保留事項（アイデア #2、#5）と再評価は、評価記録 evaluations/2026-10-31-goose.md の発動条件・再評価条件が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 - [ ] Leon の再評価は、評価記録 evaluations/2026-10-31-leon.md の発動条件が満たされた場合に行う。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 - [ ] 試行1（アプリ向け検証スキル）を開始する（評価記録 evaluations/2026-11-12-verification-depth.md の試行1が正本。発動条件はユーザーが触るアプリの新規制作の開始であり、時間枠は持たない（事象依存）。配線先: repo-doc:muse-workspace/README.md）
-- [ ] 試行2（thermos 型監査）を開始する（同評価記録の試行2が正本。開始点は試行1の評価の完了時点であり、準備作業は開始点を待たずに行う。時間枠は持たない。配線先: local-doc:~/COORDINATOR_CRITERIA.md）
-- [ ] 試行3（形式検証）を開始する（同評価記録の試行3が正本。開始点は試行2の評価の完了時点であり、準備作業は開始点を待たずに行う。時間枠は持たない。配線先: local-doc:~/workspace/custom-connectors/custom.github-ksk-bot/CONNECTOR.md）
+- [ ] 試行2（thermos 型監査）を開始する（同評価記録の試行2が正本。開始点は試行1の評価の完了時点であり、準備作業は開始点を待たずに行う。時間枠は持たない。配線先: local-doc:~/COORDINATOR_CRITERIA.md）（準備作業は 2026-11-13 に実施済み。測定集合の下書き（差し戻し実例7件、故障埋め込み案8件）と thermos 原文の精読。記録は evaluations/2026-11-12-verification-depth.md「準備作業の記録（2026-11-13）」と evaluations/2026-11-13-verification-depth-trial2-prep.md）
+- [ ] 試行3（形式検証）を開始する（同評価記録の試行3が正本。開始点は試行2の評価の完了時点であり、準備作業は開始点を待たずに行う。時間枠は持たない。配線先: local-doc:~/workspace/custom-connectors/custom.github-ksk-bot/CONNECTOR.md）（準備作業は 2026-11-13 に実施済み。道具候補5件の一次情報確認と判定の性質56件の列挙。記録は evaluations/2026-11-12-verification-depth.md「準備作業の記録（2026-11-13）」と evaluations/2026-11-13-verification-depth-trial3-prep.md）
 - [ ] Letta の保留事項（保留 #3）の再評価は、評価記録 evaluations/2026-10-31-letta.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 - [ ] LiteLLM の再評価（2件）は、評価記録 evaluations/2026-10-31-litellm.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
 - [ ] Mem0 の再評価は、評価記録 evaluations/2026-10-31-mem0.md の再評価条件が満たされた場合に開始する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 持たない（発動条件が事象依存のため）
