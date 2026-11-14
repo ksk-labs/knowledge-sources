@@ -3,7 +3,7 @@
 外部の知識源を取り込むかどうかを、登録・評価・試行・採用の手順で判断し、その証跡を残すプロジェクト。知識源そのものの置き場ではなく、判断の記録の置き場である。
 
 - 作成日: 2026-10-27
-- 最終更新: 2026-11-13
+- 最終更新: 2026-11-14
 - セキュリティレベル: 標準
 - 雛形バージョン: v2.5.0
 
@@ -80,7 +80,7 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
   - 剪定試行（文脈エンジニアリング評価の判定1＝ ~/AGENTS.md の高度点検と剪定）: 2026-10-28 に実施済み（完了）。記録は muse-workspace のプロジェクト記録
   - ACI 試行（building-effective-agents 評価の判定1）: 保留中。発動条件は新規のヘルパー／コネクタを作成するとき（その作成物自体を試行対象とする）。時間枠は 2026-12-31
   - features.json 試行（ハーネス評価の判定1）: 保留中。メディアの配信確認・図書館連携プロジェクトの第2段階の着手前に開始する。時間枠は 2026-12-31（それまでに第2段階へ着手していない場合は対象プロジェクトを見直す）
-  - 検証の深さの3試行（検証スキル、thermos 型監査、形式検証。定義と配線先宣言の正は evaluations/2026-11-12-verification-depth.md）: 2026-11-12 に登録し、採用候補、未開始。2026-11-13 に試行1の開始点の文言を精密化した（発動はアプリの新規制作が始まる時点、生成と駆動の実行は最初に駆動可能な面ができた時点）。試行1はアプリ制作の発動待ち、試行2・試行3は実施順序の開始点待ちであり、準備作業は開始点を待たずに行う。時間枠は持たない（棚卸し対象）
+  - 検証の深さの3試行（検証スキル、thermos 型監査、形式検証。定義と配線先宣言の正は evaluations/2026-11-12-verification-depth.md）: 2026-11-12 に登録し、採用候補、未開始。2026-11-13 に試行1の開始点の文言を精密化した（発動はアプリの新規制作が始まる時点、生成と駆動の実行は最初に駆動可能な面ができた時点）。2026-11-13 に試行2・試行3の発動検出（項目B5）を実施した（評価記録へ試行ごとの機械可読な状態行の様式を定め、3試行とも初期状態「未発動 (2026-11-12)」を置き、scripts/check_trial_wiring.py を拡張して「試行N の評価完了なのに試行N+1 が未発動」を検出する。故障ケース 15/15、CI で実走確認）。試行1はアプリ制作の発動待ち、試行2・試行3は実施順序の開始点待ちであり、準備作業は開始点を待たずに行う。時間枠は持たない（棚卸し対象）
 
 ### 未実装
 
@@ -88,8 +88,10 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 
 ## 進捗
 
-- 2026-11-13: 試行1の開始点の文言精密化を実施した（検証の深さの3試行の機械的保証の項目A）。評価記録 evaluations/2026-11-12-verification-depth.md の試行1の発動条件を「発動はアプリの新規制作が始まる時点、生成と駆動の実行は最初に駆動可能な面（画面・経路）ができた時点」へ直し、旧文言からの変更点と「アプリ型」の定義（2026-11-12 のユーザー確認）を同記録の試行1の箇所に置いた。本記録の決定履歴と試行の状態の要約へも実施を記録した。2026-11-12 のユーザー決定による。
+- 2026-11-13: 試行1の開始点の文言精密化を実施した（検証の深さの3試行の機械的保証の項目A）。評価記録 evaluations/2026-11-12-verification-depth.md の試行1の発動条件を「発動はアプリの新規制作が始まる時点、生成と駆動の実行は最初に駆動可能な面（画面・経路）ができた時点」へ直し、旧文言からの変更点と「アプリ型」の定義（2026-11-12 のユーザー確認）を同記録の試行1の箇所に置いた。本記録の決定履歴と試行の状態の要約へも実施を記録した。着地は land.py 経由で main へ直接（コミット 25478b64bb5c569e64d0ba42f16455934a8e96c2）。checks の workflow run 43263179740 は completed・success。2026-11-12 のユーザー決定による。
   検証記録: ~/workspace/pocock-flow-adoption/work-vd-a/verification-log.md（対象: 試行1の開始点の文言精密化）
+- 2026-11-13: 試行2・試行3の発動検出を実施した（検証の深さの3試行の機械的保証の項目B5）。評価記録 evaluations/2026-11-12-verification-depth.md へ試行ごとの機械可読な状態行の様式（`- 試行状態: 試行N=<状態> (<日付>)`、状態は未発動／発動済み／評価完了）を定めて3試行とも初期状態「未発動 (2026-11-12)」を置き、scripts/check_trial_wiring.py を拡張して「試行N の評価完了なのに試行N+1 が未発動」を検出するようにした。故障ケース 15/15、CI で実走確認。着地は land.py 経由で main へ直接（コミット 81f497f2ca189873f4ea97af471d7e23efd38fd4）。checks の workflow run 43269600475 は completed・success で、check-run 3件（checks・environment・taint）はいずれも completed・success。2026-11-12 のユーザー決定による。
+  検証記録: ~/workspace/pocock-flow-adoption/work-vd-b5/verification-log.md（対象: 試行2・試行3の発動検出）
 - 2026-11-12: 検証の深さの評価（evaluations/2026-11-12-verification-depth.md）を作成し、登録簿へ e2e と thermos を新規登録（いずれも採用候補）、pstack の note へ検証系の再評価へのポインタを追記した。2026-11-12 のユーザー決定に基づく3試行（検証スキル、thermos 型監査、形式検証）を宣言し、実施順序は試行1→試行2→試行3、全試行で枠消費を測定項目に含める。試行の定義と配線先宣言は評価記録が正。深さの要求水準の正本化（Q4）は muse-workspace の README「検証の深さの設計」として並行して実施する（記録は muse-workspace のプロジェクト記録）
   検証記録: ~/workspace/pocock-flow-adoption/evidence/verification-depth-decision.md（対象: 検証の深さの決定の記録と土台の整備）
 - 2026-11-08: プロジェクト記録の常駐指示と履歴を分離した（Pocock フロー導入・段階3の展開）。冒頭に「読み方」節を置き、常駐指示の範囲（冒頭メタと目的・範囲・構成・運用ルールの4節）を明示した。規則の実質は変更していない。形の決定と根拠は ~/workspace/pocock-flow-adoption/STAGE3.md が正。
@@ -166,6 +168,8 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [x] Jules（Google）の登録・評価は完了した（evaluations/2026-11-02-jules.md。提供元の終了発表により再評価は行わない。この行は同評価記録の次のアクションの棚卸し先である。配線先: repo-doc:knowledge-sources/docs/project-record.md）（2026-11-05、ユーザーが閉じてよいと決定したため本項目を閉じる。残る作業はない）
 - [x] 試行1の開始点の文言精密化（2026-11-13 に実施済み。評価記録 evaluations/2026-11-12-verification-depth.md の試行1を参照。2026-11-12 のユーザー決定による検証の深さの3試行の機械的保証の項目A）
   検証記録: ~/workspace/pocock-flow-adoption/work-vd-a/verification-log.md（対象: 試行1の開始点の文言精密化）
+- [x] 試行2・試行3の発動検出（2026-11-13 に実施済み。評価記録 evaluations/2026-11-12-verification-depth.md へ試行ごとの機械可読な状態行の様式を定めて3試行とも初期状態「未発動 (2026-11-12)」を置き、scripts/check_trial_wiring.py を拡張して「試行N の評価完了なのに試行N+1 が未発動」を検出する。故障ケース 15/15、CI で実走確認。着地コミット 81f497f2ca189873f4ea97af471d7e23efd38fd4、checks の workflow run 43269600475 は completed・success、check-run 3件とも completed・success。2026-11-12 のユーザー決定による検証の深さの3試行の機械的保証の項目B5）
+  検証記録: ~/workspace/pocock-flow-adoption/work-vd-b5/verification-log.md（対象: 試行2・試行3の発動検出）
 - [ ] パーソナルAIエージェント候補の評価を行う。登録済みは13件（openclaw、copilotkit-opendots、openbot、hermes-agent、nanobot、nanoclaw、zeroclaw、ironclaw、moltis、qwenpaw、picoclaw）と周辺候補2件（leon、khoj）。hermes-agent、qwenpaw、nanobot、zeroclaw、nanoclaw、ironclaw、moltis、picoclaw、openclaw、copilotkit-opendots、leon、openbot は評価済み、khoj、pipali は採用候補（評価済み）で、その他は未評価。補完調査の示唆では hermes-agent と qwenpaw が「完全無料運用」の公式裏付けが最も明確で優先候補。openclaw は BYOK が二次情報のみ、copilotkit-opendots と openbot は BYOK が未確認のため、各評価で最初に確認する。評価の論点は各登録項目の note が正本で、ここには複写しない。採用先の想定は共有環境であり、試行に進む場合は source-evaluation スキルの guardrail（重い採用は akapen でユーザーと整合してから）に従う。評価は 2026-10-31 に前倒しして開始し、hermes-agent、qwenpaw、nanobot、zeroclaw、nanoclaw、ironclaw、moltis、picoclaw、openclaw、copilotkit-opendots、khoj、leon、openbot、pipali は同日評価済み（パーソナルAIエージェント候補の評価は一巡した。残りは評価中に新規登録した anthropic-sandbox-runtime で、評価は 2026-10-31 に前倒しして開始した（当初の開始点は pipali のサンドボックス設計取り込み試行の着手判断時だった）。以後も順次進める。ユーザーの指示により、評価の途中で得た有益な情報は新規登録して評価対象に加える）
 - [ ] IronClaw の隔離実行役としての限定導入の試行を開始する（評価記録 evaluations/2026-10-31-ironclaw.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。Hermes 試行の判定後に着手判断をし、試行前に akapen でユーザーと整合することが前提。時間枠: 2027-01-15）
 - [ ] ZeroClaw のゲートウェイ試行（LINE チャネル限定）を開始する（評価記録 evaluations/2026-10-31-zeroclaw.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。Hermes 試行の判定で到達経路拡張の価値が確認できた場合に開始し、試行前に akapen でユーザーと整合することが前提。時間枠: 2026-12-06）
