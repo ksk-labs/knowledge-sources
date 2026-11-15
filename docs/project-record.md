@@ -192,7 +192,7 @@ Anthropic の記事や yori のような外部知識源を、空気で取り込�
 - [ ] Langfuse の期間限定セルフホスト検証試行を行う: 最小範囲と成功条件は evaluations/2026-10-31-langfuse.md の試行案が正。試行前に akapen でユーザーと整合する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 2027-03-31
 - [ ] OpenRouter の無料モデルのみの補助供給の試行を行う: 最小範囲と成功条件は evaluations/2026-10-31-openrouter.md の試行案が正。試行前に akapen でユーザーと整合する。配線先: repo-doc:knowledge-sources/docs/project-record.md 時間枠: 2027-01-31
 - [x] 層マップの残りの評価を行う（2026-10-31 に全件前倒しで開始し、同日中に10件すべて完了。brainmaxxing、cline、goose、cursor は実行役・知識／メモリの各層、mem0、letta は知識／メモリ、langfuse は検証／観測可能性、n8n は自動化、litellm、openrouter はモデル供給の評価。各評価記録は evaluations/2026-10-31-*.md、層の状態は基盤計画の層マップが正）
-- [ ] Cursor を実行役の層の比較対象として評価する（開始: 2026-10-31。ユーザーの問いを受けて新規登録。論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md）
+- [x] Cursor を実行役の層の比較対象として評価する（開始: 2026-10-31。ユーザーの問いを受けて新規登録。論点は登録簿の note が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md）（評価完了: 2026-10-31。評価記録 evaluations/2026-10-31-cursor.md。判定は見送り（実行役としての導入・Free 枠の試用・選定根拠への利用）と保留（設計思想の取り込みは新規試行なし）。登録簿 status は「評価済み」）
 - [ ] OpenClaw のゲートウェイ到達経路の再判定を行う（評価記録 evaluations/2026-10-31-openclaw.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。Hermes 試行の判定（2026-11-22）を受けた後に行い、試行へ進める場合は試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-29）
 - [ ] Hermes Agent のゲートウェイ限定試行を開始する（評価記録 evaluations/2026-10-31-hermes-agent.md の試行案が正本。配線先: repo-doc:knowledge-sources/docs/project-record.md。試行前に akapen でユーザーと整合することが前提。時間枠: 2026-11-22）
 - [ ] 保留中の試行は発動条件が満たされたら開始する（各試行の発動条件と配線先宣言は評価記録が正であり、ここには複写しない）
