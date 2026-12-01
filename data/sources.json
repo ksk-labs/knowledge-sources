@@ -427,9 +427,9 @@
     "published": null,
     "updated": null,
     "category": "ハーネス／コーディングエージェント",
-    "status": "評価済み",
+    "status": "改訂あり",
     "supersedes": null,
-    "note": "GitHub リポジトリを Google のクラウド VM にクローンし、計画の提示と承認を経てコード変更とプルリクエスト作成までを自律的に行う非同期コーディングエージェント。登録の経緯: 2026-11-01 のクラウドエージェント調査で「無料枠が豊富と言える完成品は実質 Jules のみ（無料 15 タスク/日・同時 3 件）」と結論し、レジストリへの登録・評価が未実施の課題として残っていた。2026-11-02 に登録と評価を実施した。一次確認の要点（2026-11-02、公式原文）: 無料枠は 15 タスク/日（rolling 24 時間）・同時 3 件・Gemini 2.5 Pro で、調査時の数値と一致した。有料側は単独販売ではなく Google AI プランの特典で、Pro は 100 タスク/日・同時 15 件、Ultra は 300 タスク/日・同時 60 件。面は Web、CLI（Jules Tools）、REST API（v1alpha、alpha の明記あり）。モデルは Gemini のみで BYOK は無い。決定的な事実: 公式 changelog「Jules Turndown」（2026-10-29）で、2026-11-11 に読み取り専用化し 2026-12-31 に終了することが発表済みであり、学びは Google Antigravity へ統合される。したがって採用候補にはなり得ず、判定は導入の見送りと設計思想の参照の保留で、status は評価済みとした。評価記録は evaluations/2026-11-02-jules.md。製品ページに発行日・更新日の表示が無いため published／updated は null とし、経緯の日付（2024-12-11 発表、2025-08-06 正式提供開始、2026-10-29 終了発表）は評価記録の系譜に記録した。"
+    "note": "GitHub リポジトリを Google のクラウド VM にクローンし、計画の提示と承認を経てコード変更とプルリクエスト作成までを自律的に行う非同期コーディングエージェント。登録の経緯: 2026-11-01 のクラウドエージェント調査で「無料枠が豊富と言える完成品は実質 Jules のみ（無料 15 タスク/日・同時 3 件）」と結論し、レジストリへの登録・評価が未実施の課題として残っていた。2026-11-02 に登録と評価を実施した。一次確認の要点（2026-11-02、公式原文）: 無料枠は 15 タスク/日（rolling 24 時間）・同時 3 件・Gemini 2.5 Pro で、調査時の数値と一致した。有料側は単独販売ではなく Google AI プランの特典で、Pro は 100 タスク/日・同時 15 件、Ultra は 300 タスク/日・同時 60 件。面は Web、CLI（Jules Tools）、REST API（v1alpha、alpha の明記あり）。モデルは Gemini のみで BYOK は無い。決定的な事実: 公式 changelog「Jules Turndown」（2026-10-29）で、2026-11-11 に読み取り専用化し 2026-12-31 に終了することが発表済みであり、学びは Google Antigravity へ統合される。したがって採用候補にはなり得ず、判定は導入の見送りと設計思想の参照の保留で、status は評価済みとした。評価記録は evaluations/2026-11-02-jules.md。製品ページに発行日・更新日の表示が無いため published／updated は null とし、経緯の日付（2024-12-11 発表、2025-08-06 正式提供開始、2026-10-29 終了発表）は評価記録の系譜に記録した。2026-12-01 の月次確認で改訂を検出：公式変更履歴 2026-10-29「Jules Turndown」により、Jules は 2026-12-31 に終了予定。セッションの継続は 2026-11-11 までで、それ以後は年末まで読み取り専用。無料枠の表示自体は変わらず（15 tasks/day、3 concurrent tasks、Gemini 2.5 Pro）。評価はこのジョブでは行わない。"
   },
   {
     "id": "antigravity",
@@ -478,5 +478,125 @@
     "status": "採用候補",
     "supersedes": [],
     "note": "thermo-nuclear branch review のプラグインであり、pstack とは別のプラグインである（2026-11-12 の一次確認で確定）。MIT。スキル3件（thermos＝統括、thermo-nuclear-review＝バグ・破損・セキュリティ等の深い監査、thermo-nuclear-code-quality-review＝保守性の厳格な監査）で構成され、git diff と変更ファイルの内容を対象に2つのサブエージェントを並列に走らせ、所見を統合する。評価は evaluations/2026-11-12-verification-depth.md。2026-11-12 のユーザー決定により、セキュリティ／正しさ特化の監査軸の試行対象（採用候補）。取り込みは Cursor プラグインの導入ではなく、観点とルーブリックを私たちのレビュー機構へ再構成する形である。試行の定義は同評価記録の試行2が正。"
+  },
+  {
+    "id": "anthropic-components-of-agent-memory",
+    "title": "The components of agent memory",
+    "url": "https://www.anthropic.com/research/components-of-agent-memory",
+    "publisher": "Anthropic",
+    "published": "2026-11-06",
+    "updated": null,
+    "category": "文脈管理",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。Anthropic Research の記事。エージェントのメモリの構成要素が主題。日付は一覧ページの Published 表示から取得。"
+  },
+  {
+    "id": "anthropic-building-strong-safety-evaluations",
+    "title": "Building strong safety evaluations",
+    "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+    "publisher": "Anthropic",
+    "published": "2026-11-13",
+    "updated": null,
+    "category": "評価",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの Published 表示から取得。"
+  },
+  {
+    "id": "claude-message-threads",
+    "title": "Make long-running agents faster with message threads",
+    "url": "https://claude.com/resources/articles/message-threads",
+    "publisher": "Anthropic (Claude)",
+    "published": "2026-11-02",
+    "updated": null,
+    "category": "ハーネス",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの表示から取得。"
+  },
+  {
+    "id": "claude-building-always-on-agents",
+    "title": "Building always-on agents",
+    "url": "https://claude.com/resources/articles/building-always-on-agents",
+    "publisher": "Anthropic (Claude)",
+    "published": "2026-11-13",
+    "updated": null,
+    "category": "エージェント設計",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの表示から取得。"
+  },
+  {
+    "id": "claude-how-claude-code-team-thinks-about-verification",
+    "title": "How the Claude Code team thinks about verification",
+    "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+    "publisher": "Anthropic (Claude)",
+    "published": "2026-11-16",
+    "updated": null,
+    "category": "評価",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの表示から取得。"
+  },
+  {
+    "id": "claude-skills-over-mcp-tasks-and-more",
+    "title": "MCP servers can now ship skills, tasks, and more",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "publisher": "Anthropic (Claude)",
+    "published": "2026-11-24",
+    "updated": null,
+    "category": "ツール設計",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの表示から取得。"
+  },
+  {
+    "id": "claude-chaos-loop-claude-docs-launch",
+    "title": "Using a \"chaos loop\" to harden the Claude Docs launch",
+    "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
+    "publisher": "Anthropic (Claude)",
+    "published": "2026-11-17",
+    "updated": null,
+    "category": "評価",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの表示から取得。"
+  },
+  {
+    "id": "claude-safely-scaling-multi-agent-teams",
+    "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
+    "url": "https://claude.com/resources/articles/safely-scaling-multi-agent-teams-with-claude-fable-5-2",
+    "publisher": "Anthropic (Claude)",
+    "published": "2026-11-09",
+    "updated": null,
+    "category": "エージェント設計",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの表示から取得。"
+  },
+  {
+    "id": "claude-managed-agents-control-plane",
+    "title": "Operate Claude Managed Agents inside your security perimeter",
+    "url": "https://claude.com/resources/articles/managed-agents-control-plane-for-enterprise",
+    "publisher": "Anthropic (Claude)",
+    "published": "2026-11-12",
+    "updated": null,
+    "category": "ハーネス",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの表示から取得。"
+  },
+  {
+    "id": "claude-enterprise-guide-to-securing-coding-agents",
+    "title": "The enterprise guide to securing coding agents",
+    "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+    "publisher": "Anthropic (Claude)",
+    "published": "2026-11-23",
+    "updated": null,
+    "category": "ツール設計",
+    "status": "未評価",
+    "supersedes": null,
+    "note": "2026-12-01 の月次確認で新規登録。日付は一覧ページの表示から取得。"
   }
 ]
