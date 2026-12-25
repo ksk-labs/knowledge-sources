@@ -14,6 +14,7 @@
 | `data/sources.json` | 知識源の登録簿（1件ごとに日付・カテゴリ・状態・置き換え関係を持つ） |
 | `evaluations/` | 評価記録。`YYYY-MM-DD-<slug>.md`、調査レポートの形式（結論／根拠／未確認事項／前提）に固定の評価観点を加えたもの |
 | `docs/project-record.md` | このプロジェクトの記録 |
+- CI（`.github/workflows/checks.yml`）: 秘密情報スキャンは gitleaks CLI を版と SHA-256 固定で取得して直接実行し、ライセンス判定を持つ Action 経由は使わない。版更新手順は checks.yml のコメントが正
 
 ## 運用の流れ
 
