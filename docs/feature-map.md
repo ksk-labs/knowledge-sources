@@ -33,7 +33,7 @@
 
 | 機能名 | 所在 | 説明 |
 | --- | --- | --- |
-| sources.json | `data/sources.json` | 配列（50件） |
+| sources.json | `data/sources.json` | 配列（58件） |
 
 ### docs
 
